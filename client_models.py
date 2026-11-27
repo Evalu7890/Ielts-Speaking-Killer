@@ -22,6 +22,7 @@ class ClientModels:
     def __init__(self, default):
         self.default = default
         self.custom = None
+        self.before_default_request = None
         self.lock = threading.RLock()
 
     def current(self):
@@ -73,9 +74,15 @@ class ClientModels:
             candidate = self.candidate(payload)
             self.custom = None if candidate is self.default else candidate
 
-    def transcribe(self, *args, **kwargs): return self.current().transcribe(*args, **kwargs)
+    def scored_provider(self):
+        active = self.current()
+        if active is self.default and active.enabled and self.before_default_request:
+            self.before_default_request()
+        return active
 
-    def assess(self, *args, **kwargs): return self.current().assess(*args, **kwargs)
+    def transcribe(self, *args, **kwargs): return self.scored_provider().transcribe(*args, **kwargs)
+
+    def assess(self, *args, **kwargs): return self.scored_provider().assess(*args, **kwargs)
 
 
 class ClientContext:

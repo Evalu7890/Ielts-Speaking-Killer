@@ -20,16 +20,23 @@ from client_models import ClientContext
 
 class AccountStore:
     lifetime = 7 * 86400
+    integrity_error = sqlite3.IntegrityError
+    record_limit = 4 * 1024 * 1024
 
     def __init__(self, path):
         self.path = Path(path)
         self.path.parent.mkdir(parents=True, exist_ok=True)
+        self.init_limits()
+        with self.connect() as db:
+            db.execute('PRAGMA journal_mode=WAL')
+            db.executescript(self.schema)
+
+    def init_limits(self):
         self.hash_slots = threading.BoundedSemaphore(4)
         self.attempt_lock = threading.Lock()
         self.attempts = {}
-        with self.connect() as db:
-            db.execute('PRAGMA journal_mode=WAL')
-            db.executescript('''
+
+    schema = '''
                 CREATE TABLE IF NOT EXISTS users (
                     id TEXT PRIMARY KEY, username TEXT NOT NULL UNIQUE,
                     display_name TEXT NOT NULL, salt BLOB NOT NULL, password_hash BLOB NOT NULL,
@@ -54,7 +61,7 @@ class AccountStore:
                     user_id TEXT PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
                     document TEXT NOT NULL);
                 CREATE INDEX IF NOT EXISTS record_order ON records(user_id,updated DESC);
-            ''')
+            '''
 
     @contextmanager
     def connect(self):
@@ -105,7 +112,7 @@ class AccountStore:
         try:
             with self.connect() as db:
                 db.execute('INSERT INTO users VALUES(?,?,?,?,?,?)', (uid,name,display,salt,digest,time.time()))
-        except sqlite3.IntegrityError:
+        except self.integrity_error:
             raise PracticeError('这个用户名已被使用，请换一个。', 409)
         return self.new_login({'id':uid, 'username':display})
 
@@ -153,9 +160,10 @@ class AccountStore:
         sid = self.identifier(document.get('id'))
         clean = {k:v for k,v in document.items() if k in ('id','mode','state','part','topic','question','answers','report','part2_result','date','selection')}
         encoded = json.dumps(clean, ensure_ascii=False)
-        if len(encoded)>4*1024*1024: raise PracticeError('这条记录内容过大。',413)
+        if len(encoded.encode('utf-8')) > self.record_limit:
+            raise PracticeError('这条记录内容过大。', 413)
         with self.connect() as db:
-            db.execute('BEGIN IMMEDIATE')
+            self.lock_record(db, uid)
             old = db.execute('SELECT document FROM records WHERE user_id=? AND sid=?',(uid,sid)).fetchone()
             previous = json.loads(old[0]) if old else {}
             if not authoritative and previous.get('report'):
@@ -163,6 +171,9 @@ class AccountStore:
                     if key in previous: clean[key] = previous[key]
             clean['date'] = previous.get('date') or clean.get('date') or datetime.now(timezone.utc).isoformat()
             db.execute('INSERT INTO records VALUES(?,?,?,?) ON CONFLICT(user_id,sid) DO UPDATE SET document=excluded.document,updated=excluded.updated', (uid,sid,json.dumps(clean,ensure_ascii=False),time.time()))
+
+    def lock_record(self, db, uid):
+        db.execute('BEGIN IMMEDIATE')
 
     def history(self, uid):
         with self.connect() as db:
@@ -200,23 +211,31 @@ class AccountStore:
             if sid not in engine.sessions: return
             state = copy.deepcopy(engine.sessions[sid])
             public = engine.public(state)
-            if mode=='mock': state['_saved_remaining'] = engine.remaining(state)
+            if mode=='mock':
+                state['_saved_remaining'] = engine.remaining(state)
+                if getattr(engine, 'cloud_clock', False):
+                    state['_cloud_clock'] = True
         with self.connect() as db:
             db.execute('INSERT INTO engine_states VALUES(?,?,?,?,?) ON CONFLICT(user_id,sid) DO UPDATE SET document=excluded.document,updated=excluded.updated', (uid,sid,mode,json.dumps(state,ensure_ascii=False),time.time()))
             with context.engine.lock:
                 db.execute('INSERT INTO drawn VALUES(?,?) ON CONFLICT(user_id) DO UPDATE SET document=excluded.document', (uid,json.dumps(context.engine.seen)))
         self.save_record(uid, public, authoritative=True)
 
-    def restore(self, uid, context):
+    def restore(self, uid, context, sid=None, cloud=False):
         with self.connect() as db:
             seen = db.execute('SELECT document FROM drawn WHERE user_id=?',(uid,)).fetchone()
             if seen: context.engine.seen = {int(k):v for k,v in json.loads(seen[0]).items()}
             for mode, engine, limit in [('practice',context.engine,30),('mock',context.mocks,10)]:
-                rows = db.execute('SELECT document FROM engine_states WHERE user_id=? AND mode=? ORDER BY updated DESC LIMIT ?',(uid,mode,limit))
+                if sid is not None:
+                    rows = db.execute('SELECT document FROM engine_states WHERE user_id=? AND mode=? AND sid=?',(uid,mode,sid))
+                elif cloud:
+                    continue
+                else:
+                    rows = db.execute('SELECT document FROM engine_states WHERE user_id=? AND mode=? ORDER BY updated DESC LIMIT ?',(uid,mode,limit))
                 for row in rows:
                     state = json.loads(row[0]); state['busy'] = False
                     if mode=='mock':
-                        if state['state'] not in ('paused','complete'):
+                        if state['state'] not in ('paused','complete') and (not cloud or not state.get('_cloud_clock')):
                             state['resume_state'] = state['state']; state['state'] = 'paused'
                             state['remaining'] = state.pop('_saved_remaining',None); state['deadline'] = None
                         state['updated'] = engine.clock()

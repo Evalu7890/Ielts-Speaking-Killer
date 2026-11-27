@@ -29,9 +29,9 @@ python server.py
 
 评分需要可用的音频模型及其 API Key。可在网站的「模型设置」中填写个人 API；也可参考 `.env.example` 在服务端配置网站默认模型。请勿将真实 API Key 提交到 GitHub。
 
-## 部署状态
+## 部署
 
-当前版本以本地运行和本地 SQLite 存储为主。Vercel 部署和云端数据存储尚需适配，不能直接将当前仓库部署后视为完整可用的网站。
+Vercel 版使用 PostgreSQL 保存账号、录音和练习记录。配置步骤见 [Vercel 部署说明](deploy/vercel.md)。
 
 ## 说明
 

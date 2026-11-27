@@ -5,6 +5,7 @@ import mimetypes
 import os
 import threading
 import sqlite3
+from contextlib import ExitStack
 from http.cookies import CookieError, SimpleCookie
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -38,6 +39,7 @@ class Handler(BaseHTTPRequestHandler):
     native_speech = NativeSpeech()
     client_lock = threading.Lock()
     server_version = "SpeakingPractice/1.0"
+    cloud = False
 
     def log_message(self, fmt, *args):
         # Do not log request bodies, keys, audio, or transcripts.
@@ -62,6 +64,10 @@ class Handler(BaseHTTPRequestHandler):
 
     def public_origins(self):
         values = os.environ.get('PUBLIC_ORIGIN','').split(',')
+        if self.cloud:
+            for key in ('VERCEL_URL', 'VERCEL_BRANCH_URL', 'VERCEL_PROJECT_PRODUCTION_URL'):
+                if os.environ.get(key):
+                    values.append('https://' + os.environ[key])
         runtime = ROOT/'tmp'/'public-share'/'origin.json'
         try:
             if runtime.exists() and runtime.stat().st_size<4096:
@@ -83,7 +89,8 @@ class Handler(BaseHTTPRequestHandler):
         if self.headers.get("Host") not in allowed_hosts:
             raise PracticeError("网站地址不在允许列表中。", 403)
         origin = self.headers.get("Origin")
-        if origin and origin not in ({"http://" + h for h in hosts} | public):
+        if origin and (origin not in ({"http://" + h for h in hosts} | public)
+                       or (self.cloud and urlsplit(origin).netloc != self.headers.get('Host'))):
             raise PracticeError("请求来源不允许。", 403)
 
     def config(self):
@@ -113,7 +120,18 @@ class Handler(BaseHTTPRequestHandler):
     def bind_client(self):
         self.auth_user = self.accounts().user(self.auth_token())
         if not self.auth_user: raise PracticeError('请先登录。',401)
-        self.client_context = self.server.account_clients.get(self.auth_user['id'])
+        uid = self.auth_user['id']
+        if self.cloud:
+            parts = urlsplit(self.path).path.strip('/').split('/')
+            is_engine = len(parts) > 1 and parts[1] in ('sessions', 'mock')
+            if self.command == 'POST' and (is_engine or parts == ['api', 'config'] or parts == ['api', 'history', 'clear']):
+                self.request_scope.enter_context(self.accounts().account_operation(uid))
+            if not is_engine and (len(parts) < 2 or parts[1] != 'config'):
+                return
+            sid = parts[2] if is_engine and len(parts) >= 3 else None
+            self.client_context = self.accounts().load_context(uid, self.engine.assessor, sid=sid)
+        else:
+            self.client_context = self.server.account_clients.get(uid)
         self.engine = self.client_context.engine
 
     def mocks(self):
@@ -126,22 +144,31 @@ class Handler(BaseHTTPRequestHandler):
             if path == '/api/health':
                 return self.send_json({'ok':True, 'auth_required':True, 'bank':self.engine.bank['counts'], 'rubric_version':'1.0'})
             if path == '/api/auth/me':
-                return self.send_json({'user':self.accounts().user(self.auth_token())})
+                return self.send_json({'user':self.accounts().user(self.auth_token()), 'cloud': self.cloud})
             if path.startswith('/api/'):
                 self.bind_client()
             if path == '/api/history':
+                if self.cloud:
+                    offset = int(parse_qs(urlsplit(self.path).query).get('offset', ['0'])[0])
+                    return self.send_json(self.accounts().history_page(self.auth_user['id'], offset))
                 return self.send_json({'records':self.accounts().history(self.auth_user['id'])})
             if path == '/api/recordings':
                 sid = parse_qs(urlsplit(self.path).query).get('session_id',[''])[0]
                 return self.send_json({'clips':self.accounts().clips(self.auth_user['id'],sid)})
             components = [unquote(c) for c in path.strip('/').split('/')]
             if len(components)==4 and components[:2]==['api','recordings']:
-                raw = self.accounts().clip(self.auth_user['id'],components[2],components[3])
+                if self.cloud:
+                    offset = int(parse_qs(urlsplit(self.path).query).get('offset', ['0'])[0])
+                    raw, total = self.accounts().clip_part(self.auth_user['id'],components[2],components[3],offset)
+                else:
+                    raw = self.accounts().clip(self.auth_user['id'],components[2],components[3])
                 self.send_response(200)
                 self.send_header('Content-Type','audio/wav')
                 self.send_header('Content-Length',str(len(raw)))
                 self.send_header('Cache-Control','no-store')
                 self.send_header('X-Content-Type-Options','nosniff')
+                if self.cloud:
+                    self.send_header('X-Recording-Length',str(total))
                 self.end_headers(); self.wfile.write(raw); return
             if path in ("/index.html", "/web", "/web/", "/web/index.html"):
                 self.send_response(302)
@@ -165,6 +192,7 @@ class Handler(BaseHTTPRequestHandler):
                     return self.send_json(engine.public(engine.get(path.rsplit("/", 1)[-1])))
             allowed = {"/": "index.html", "/boot.js": "boot.js", "/app.js": "app.js", "/styles.css": "styles.css", "/recorder-worklet.js": "recorder-worklet.js", "/audio.mjs": "audio.mjs", "/mock-exam.js": "mock-exam.js", "/mock-audio.mjs": "mock-audio.mjs", "/assets/speaking-photo-4343205.jpg": "assets/speaking-photo-4343205.jpg", "/assets/speaking-doodle-pink.png": "assets/speaking-doodle-pink.png"}
             allowed.update({"/handdrawn.mjs": "handdrawn.mjs", "/vendor/rough.esm.js": "vendor/rough.esm.js", "/assets/fonts/PatrickHand-Regular.woff2": "assets/fonts/PatrickHand-Regular.woff2", "/assets/fonts/LXGWWenKaiGBLite-Regular.woff2": "assets/fonts/LXGWWenKaiGBLite-Regular.woff2"})
+            allowed['/assets/login-doodles.png'] = 'assets/login-doodles.png'
             allowed.update({'/entry.js':'entry.js','/account.mjs':'account.mjs'})
             if path not in allowed:
                 raise PracticeError("页面不存在。", 404)
@@ -186,6 +214,11 @@ class Handler(BaseHTTPRequestHandler):
             self.send_json({'error':'读取未完成，请稍后重试。'},500)
 
     def do_POST(self):
+        with ExitStack() as scope:
+            self.request_scope = scope
+            self.dispatch_post()
+
+    def dispatch_post(self):
         try:
             self.check_origin()
             if self.headers.get("X-Practice-Client") != "1":
@@ -204,11 +237,17 @@ class Handler(BaseHTTPRequestHandler):
                 operation = self.accounts().register if path.endswith('register') else self.accounts().login
                 user, token = operation(payload.get('username'),payload.get('password'),self.client_address[0])
                 self.login_cookie(token)
-                return self.send_json({'user':user},201 if path.endswith('register') else 200)
+                return self.send_json({'user':user, 'cloud': self.cloud},201 if path.endswith('register') else 200)
             if path == '/api/auth/logout':
                 self.accounts().logout(self.auth_token()); self.login_cookie('')
                 return self.send_json({'ok':True})
             self.bind_client()
+            if self.cloud and path == '/api/recordings/upload-part':
+                self.accounts().upload_part(self.auth_user['id'], payload)
+                return self.send_json({'ok': True})
+            if self.cloud and 'audio_upload' in payload:
+                self.used_upload = payload['audio_upload']
+                payload['audio'] = self.accounts().uploaded_audio(self.auth_user['id'], self.used_upload)
             if path == '/api/history':
                 self.accounts().save_record(self.auth_user['id'],payload.get('record'))
                 return self.send_json({'ok':True})
@@ -222,9 +261,13 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send_json(self.native_speech.synthesize(payload.get("voice_id"), payload.get("text")))
             if path == "/api/config":
                 self.client_context.models.configure(payload)
+                if self.cloud:
+                    self.accounts().save_model(self.auth_user['id'], self.client_context.models)
                 return self.send_json(self.config())
             if path == '/api/config/test':
                 candidate = self.client_context.models.candidate(payload)
+                if self.cloud and candidate is self.client_context.models.default and candidate.enabled:
+                    self.accounts().score_quota(self.auth_user['id'])
                 return self.send_json(candidate.test_connection())
             if path == "/api/sessions":
                 return self.send_json(self.engine.create(payload.get("part"), payload.get("followup", "none"), payload.get("topic_id")), 201)
@@ -253,7 +296,7 @@ class Handler(BaseHTTPRequestHandler):
             raise PracticeError("接口不存在。", 404)
         except PracticeError as exc:
             self.send_json({"error": str(exc)}, exc.status)
-        except (ValueError, TypeError, json.JSONDecodeError):
+        except (ValueError, TypeError, KeyError, AttributeError):
             self.send_json({"error": "请求格式无效。"}, 400)
         except Exception:
             self.send_json({"error": "处理未完成，回答如已提交可刷新查看或重新评估。"}, 500)

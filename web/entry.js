@@ -17,8 +17,8 @@ function setMode(next) {
   $('auth-submit').textContent=mode==='register'?'注册并开始练习':'登录';
   $('auth-status').textContent='';
 }
-async function enter(user) {
-  const account=new Account(user);
+async function enter(user, cloud) {
+  const account=new Account(user, cloud);
   await account.load();
   globalThis.speakingAccount=account;
   $('account-name').textContent=user.username;
@@ -39,16 +39,16 @@ $('auth-form').onsubmit=async event=>{
   pending=true;$('auth-submit').disabled=true;$('auth-status').textContent='';
   $('auth-submit').textContent=mode==='register'?'正在注册…':'正在登录…';
   try {
-    const {user}=await request('/api/auth/'+mode,{username:$('auth-username').value,password});
+    const {user,cloud}=await request('/api/auth/'+mode,{username:$('auth-username').value,password});
     $('auth-password').value='';$('auth-confirm').value='';
-    await enter(user);
+    await enter(user,cloud);
   } catch(error){$('auth-status').textContent=error.message;}
   finally{pending=false;$('auth-submit').disabled=false;$('auth-submit').textContent=mode==='register'?'注册并开始练习':'登录';}
 };
 setMode('login');
 destroySketch=initSketch();
 try {
-  const {user}=await request('/api/auth/me');
-  if(user)await enter(user);
+  const {user,cloud}=await request('/api/auth/me');
+  if(user)await enter(user,cloud);
 } catch(error){$('auth-status').textContent=error.message;}
 finally{pending=false;$('auth-submit').disabled=false;}

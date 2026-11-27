@@ -1,5 +1,21 @@
 import { RecordingStore, toBase64 } from './audio.mjs';
 
+const audioChunkSize = 2 * 1024 * 1024;
+
+export async function stageCloudAudio(body, upload) {
+  if (typeof body?.audio !== 'string' || body.audio.length < 3_000_000) return body;
+  const uploadId = crypto.randomUUID();
+  // Two MiB of raw audio fits below Vercel's request limit after Base64 encoding.
+  const binary = atob(body.audio);
+  const total = Math.ceil(binary.length / audioChunkSize);
+  for (let index = 0; index < total; index++) {
+    const chunk = btoa(binary.slice(index * audioChunkSize, (index + 1) * audioChunkSize));
+    await upload('/api/recordings/upload-part', {upload_id:uploadId, part_number:index, total, chunk});
+  }
+  const { audio, ...meta } = body;
+  return { ...meta, audio_upload: uploadId };
+}
+
 export async function request(path, body) {
   const response = await fetch(path, body === undefined ? { cache:'no-store' } : {
     method:'POST', headers:{'Content-Type':'application/json','X-Practice-Client':'1'}, body:JSON.stringify(body),
@@ -16,10 +32,12 @@ class AccountRecordings {
     this.queue = Promise.resolve();
   }
   async upload(clip) {
-    await this.account.request('/api/recordings',{
+    let body = {
       session_id:clip.sessionId, clip_id:clip.clipId, audio:toBase64(await clip.blob.arrayBuffer()),
       question:clip.question, part:clip.part,
-    });
+    };
+    if (this.account.cloud) body = await stageCloudAudio(body, this.account.request.bind(this.account));
+    await this.account.request('/api/recordings',body);
     const current = await this.cache.transaction('readonly',s=>s.get(clip.id));
     if (current?.savedAt===clip.savedAt) {
       current.pendingUpload=false;
@@ -39,9 +57,20 @@ class AccountRecordings {
       const result=new Map(local.map(c=>[c.clipId,c]));
       for (const clip of clips) {
         if (result.get(clip.clipId)?.pendingUpload) continue;
-        const response=await fetch('/api/recordings/'+encodeURIComponent(sid)+'/'+encodeURIComponent(clip.clipId),{cache:'no-store'});
+        const path = '/api/recordings/'+encodeURIComponent(sid)+'/'+encodeURIComponent(clip.clipId);
+        const response=await fetch(path,{cache:'no-store'});
         if (!response.ok) throw new Error('录音读取失败，请重试。');
-        const value={...clip,id:JSON.stringify([sid,clip.clipId]),blob:await response.blob()};
+        const pieces = [await response.blob()];
+        const length = Number(response.headers.get('X-Recording-Length'));
+        for (let offset = pieces[0].size; offset < length;) {
+          const next = await fetch(path+'?offset='+offset, {cache:'no-store'});
+          if (!next.ok || Number(next.headers.get('X-Recording-Length')) !== length) throw new Error('录音读取失败，请重试。');
+          const piece = await next.blob();
+          if (!piece.size || offset + piece.size > length) throw new Error('录音数据不完整，请重试。');
+          pieces.push(piece);
+          offset += piece.size;
+        }
+        const value={...clip,id:JSON.stringify([sid,clip.clipId]),blob:new Blob(pieces,{type:'audio/wav'})};
         result.set(clip.clipId,value);
         await this.cache.transaction('readwrite',s=>s.put(value));
       }
@@ -61,8 +90,9 @@ class AccountRecordings {
 }
 
 export class Account {
-  constructor(user) {
+  constructor(user, cloud = false) {
     this.user=user;this.history=[];this.unsaved=new Map();this.queue=Promise.resolve();
+    this.cloud = cloud;
     this.recordings=new AccountRecordings(this);
   }
   async request(path,body) {
@@ -84,7 +114,13 @@ export class Account {
   }
   async load() {
     await this.recordings.flush();
-    this.history=(await this.request('/api/history')).records;
+    this.history = [];
+    let offset = 0;
+    do {
+      const {records, next_offset} = await this.request('/api/history?offset='+offset);
+      this.history.push(...records);
+      offset = next_offset;
+    } while (Number.isInteger(offset));
   }
   async importLocal() {
     const rows=JSON.parse(localStorage.getItem('speakwell-history')||'[]');

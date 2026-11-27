@@ -1,6 +1,7 @@
 import { encodeWav, toBase64, VOICE_PROFILES, ExaminerVoice, LocalSpeechPlayer, RecordingStore } from './audio.mjs';
 import { MockExam } from './mock-exam.js';
 import { initSketch } from './handdrawn.mjs';
+import { stageCloudAudio } from './account.mjs';
 
 const $ = id => document.getElementById(id);
 const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -27,6 +28,7 @@ const examiner = new ExaminerVoice({ requireProfile: true, localSpeech: new Loca
 try { history = account ? account.history : JSON.parse(localStorage.getItem('speakwell-history') || '[]'); if (!Array.isArray(history)) history = []; history = history.filter(item => item && typeof item.id === 'string'); } catch { history = []; }
 
 async function api(path, body) {
+  if (account?.cloud) body = await stageCloudAudio(body, account.request.bind(account));
   const response = await fetch(path, body === undefined ? { cache: 'no-store', signal: AbortSignal.timeout(15000) } : { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Practice-Client': '1' }, body: JSON.stringify(body), signal: AbortSignal.timeout(path.endsWith('/next') ? 15000 : 420000) });
   const data = await response.json();
   if (response.status === 401 && account) window.location.replace('/');
