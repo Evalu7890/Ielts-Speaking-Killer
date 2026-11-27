@@ -1,0 +1,5345 @@
+{
+  "version": "2026-09-12",
+  "source": {
+    "filename": "2026年9-12月雅思口语题库_胡卜讲外语.pdf",
+    "sha256": "1fcf417921b5e57da2d49177c615c86de026f2dae4669a98fcd2ace2f2d6e03d",
+    "pages": 53,
+    "as_of": "2026-09-25",
+    "note": "来自用户提供的汇编，保留新题、保留题和待确认标记；不代表实时更新或官方题库。"
+  },
+  "counts": {
+    "part1_topics": 46,
+    "part1_questions": 309,
+    "part2_topics": 77,
+    "part3_questions": 435
+  },
+  "part1": [
+    {
+      "id": "p1-01",
+      "title": "Work or studies 工作/学习",
+      "status": "必考",
+      "source_page": 3,
+      "questions": [
+        {
+          "id": "p1-01-q-01",
+          "text": "What subjects are you studying?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-02",
+          "text": "Do you like your subject?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-03",
+          "text": "Why did you choose to study that subject?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-04",
+          "text": "Do you think that your subject is popular in your country?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-05",
+          "text": "Do you have any plans for your studies in the next five years?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-06",
+          "text": "What are the benefits of being your age?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-07",
+          "text": "Do you want to change your major?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-08",
+          "text": "Do you prefer to study in the mornings or in the afternoons?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-09",
+          "text": "How much time do you spend on your studies each week?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-10",
+          "text": "Are you looking forward to working?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-11",
+          "text": "What technology do you use when you study?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-12",
+          "text": "What changes would you like to see in your school?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-13",
+          "text": "What work do you do?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-14",
+          "text": "Why did you choose to do that type of work (or that job)?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-15",
+          "text": "Do you like your job?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-16",
+          "text": "What requirements did you need to meet to get your current job?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-17",
+          "text": "Do you have any plans for your work in the next five years?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-18",
+          "text": "What do you think is the most important at the moment?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-19",
+          "text": "Do you want to change to another job?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-20",
+          "text": "Do you miss being a student?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-21",
+          "text": "What technology do you use at work?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-01-q-22",
+          "text": "Who helps you the most? And how?",
+          "source_page": 3
+        }
+      ]
+    },
+    {
+      "id": "p1-02",
+      "title": "Home/accommodation 家与住宿",
+      "status": "必考",
+      "source_page": 3,
+      "questions": [
+        {
+          "id": "p1-02-q-01",
+          "text": "Who do you live with?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-02-q-02",
+          "text": "Do you live in an apartment or a house?",
+          "source_page": 3
+        },
+        {
+          "id": "p1-02-q-03",
+          "text": "What part of your home do you like the most?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-02-q-04",
+          "text": "What’s the difference between where you are living now and where you have lived in the past?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-02-q-05",
+          "text": "What kind of house or apartment do you want to live in in the future?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-02-q-06",
+          "text": "What room does your family spend most of the time in?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-02-q-07",
+          "text": "What do you usually do in your apartment?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-02-q-08",
+          "text": "What kinds of accommodation do you live in?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-02-q-09",
+          "text": "Do you plan to live there for a long time?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-02-q-10",
+          "text": "Can you describe the place where you live?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-02-q-11",
+          "text": "Do you prefer living in a house or an apartment?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-02-q-12",
+          "text": "Please describe the room you live in.",
+          "source_page": 4
+        },
+        {
+          "id": "p1-02-q-13",
+          "text": "Are the transport facilities to your home very good?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-02-q-14",
+          "text": "What’s your favorite room in your apartment or house?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-02-q-15",
+          "text": "What makes you feel pleasant in your home?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-02-q-16",
+          "text": "How long have you lived there?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-02-q-17",
+          "text": "Do you think it is important to live in a comfortable environment?",
+          "source_page": 4
+        }
+      ]
+    },
+    {
+      "id": "p1-03",
+      "title": "Hometown 家乡",
+      "status": "必考",
+      "source_page": 4,
+      "questions": [
+        {
+          "id": "p1-03-q-01",
+          "text": "Have you learned anything about the history of your hometown?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-03-q-02",
+          "text": "Did you learn about the culture of your hometown in your childhood?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-03-q-03",
+          "text": "Where is your hometown?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-03-q-04",
+          "text": "Is that a big city or a small place?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-03-q-05",
+          "text": "Do you like your hometown?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-03-q-06",
+          "text": "What do you like (most) about your hometown?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-03-q-07",
+          "text": "Is there anything you dislike about it?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-03-q-08",
+          "text": "How long have you been living there?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-03-q-09",
+          "text": "Do you like living there?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-03-q-10",
+          "text": "Do you think you will continue living there for a long time?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-03-q-11",
+          "text": "Please describe your hometown a little.",
+          "source_page": 4
+        },
+        {
+          "id": "p1-03-q-12",
+          "text": "What’s your hometown famous for?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-03-q-13",
+          "text": "Did you learn about the history of your hometown at school?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-03-q-14",
+          "text": "Are there many young people in your hometown?",
+          "source_page": 4
+        },
+        {
+          "id": "p1-03-q-15",
+          "text": "Is your hometown a good place for young people to pursue their careers?",
+          "source_page": 4
+        }
+      ]
+    },
+    {
+      "id": "p1-04",
+      "title": "The area you live in 居住区域",
+      "status": "必考",
+      "source_page": 5,
+      "questions": [
+        {
+          "id": "p1-04-q-01",
+          "text": "Do you live in a noisy or a quiet area?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-04-q-02",
+          "text": "Are the people in your neighborhood nice and friendly?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-04-q-03",
+          "text": "Do you like the area that you live in?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-04-q-04",
+          "text": "Where do you like to go in that area?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-04-q-05",
+          "text": "Do you know any famous people in your area?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-04-q-06",
+          "text": "What are some changes in the area recently?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-04-q-07",
+          "text": "Do you know any of your neighbours?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-04-q-08",
+          "text": "Do you know any of your neighbors?",
+          "source_page": 5
+        }
+      ]
+    },
+    {
+      "id": "p1-05",
+      "title": "Feeling bored 无聊",
+      "status": "新题",
+      "source_page": 5,
+      "questions": [
+        {
+          "id": "p1-05-q-01",
+          "text": "Do you often feel bored?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-05-q-02",
+          "text": "When would you feel bored?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-05-q-03",
+          "text": "What do you do when you feel bored?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-05-q-04",
+          "text": "Do you think childhood is boring or adulthood is boring?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-05-q-05",
+          "text": "Did you ever find school boring when you were a child?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-05-q-06",
+          "text": "What sort of things do you find most boring now?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-05-q-07",
+          "text": "What do you do to stop yourself feeling bored?",
+          "source_page": 5
+        }
+      ]
+    },
+    {
+      "id": "p1-06",
+      "title": "Computers/tablets 电脑/平板",
+      "status": "新题",
+      "source_page": 5,
+      "questions": [
+        {
+          "id": "p1-06-q-01",
+          "text": "Would you like to use a computer or tablet?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-06-q-02",
+          "text": "In what conditions would you use a computer or tablet?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-06-q-03",
+          "text": "When was the first time you used a computer or tablet?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-06-q-04",
+          "text": "What would your life be like without computers or tablets?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-06-q-05",
+          "text": "In what conditions would it be difficult for you to use a computer or tablet?",
+          "source_page": 5
+        }
+      ]
+    },
+    {
+      "id": "p1-07",
+      "title": "Collecting things 收集物品",
+      "status": "新题",
+      "source_page": 5,
+      "questions": [
+        {
+          "id": "p1-07-q-01",
+          "text": "Do you collect things?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-07-q-02",
+          "text": "Are there any things you have kept from your childhood?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-07-q-03",
+          "text": "Would you keep old things for a long time? Why?",
+          "source_page": 5
+        },
+        {
+          "id": "p1-07-q-04",
+          "text": "Where do you usually keep things you need?",
+          "source_page": 5
+        }
+      ]
+    },
+    {
+      "id": "p1-08",
+      "title": "Lost and found 失物与拾得物",
+      "status": "新题",
+      "source_page": 6,
+      "questions": [
+        {
+          "id": "p1-08-q-01",
+          "text": "What will you do if you find something lost by others?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-08-q-02",
+          "text": "Do you report to the police when finding something lost by others? Why?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-08-q-03",
+          "text": "Have you ever lost things?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-08-q-04",
+          "text": "Will you post on social media if you lose your item?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-08-q-05",
+          "text": "Have you ever lost your keys?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-08-q-06",
+          "text": "Are you usually careful with your belongings?",
+          "source_page": 6
+        }
+      ]
+    },
+    {
+      "id": "p1-09",
+      "title": "Street market 街市/集市",
+      "status": "新题",
+      "source_page": 6,
+      "questions": [
+        {
+          "id": "p1-09-q-01",
+          "text": "What do people usually buy on the street market?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-09-q-02",
+          "text": "Do you prefer to go shopping in the shopping mall or on the street market?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-09-q-03",
+          "text": "When was the last time you went to a street market?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-09-q-04",
+          "text": "Are there many street markets in China?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-09-q-05",
+          "text": "Are there many street markets in your country?",
+          "source_page": 6
+        }
+      ]
+    },
+    {
+      "id": "p1-10",
+      "title": "Opportunities 机会",
+      "status": "新题",
+      "source_page": 6,
+      "questions": [
+        {
+          "id": "p1-10-q-01",
+          "text": "Did you have any opportunities to take part in new activities as a child?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-10-q-02",
+          "text": "Should people try as many different things as they can?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-10-q-03",
+          "text": "Is it important to seize opportunities when they come?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-10-q-04",
+          "text": "Would you like to have more opportunities in the future? Why?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-10-q-05",
+          "text": "What would you do if you had more opportunities?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-10-q-06",
+          "text": "How can you get more opportunities?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-10-q-07",
+          "text": "Do you have many opportunities in life?",
+          "source_page": 6
+        }
+      ]
+    },
+    {
+      "id": "p1-11",
+      "title": "Secondary school 中学",
+      "status": "新题",
+      "source_page": 6,
+      "questions": [
+        {
+          "id": "p1-11-q-01",
+          "text": "Do you remember your first day at secondary school?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-11-q-02",
+          "text": "Were there any subjects that you found difficult at secondary school?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-11-q-03",
+          "text": "What was your favourite subject at secondary school?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-11-q-04",
+          "text": "Is there anything you miss about your secondary school?",
+          "source_page": 6
+        }
+      ]
+    },
+    {
+      "id": "p1-12",
+      "title": "Paper 纸",
+      "status": "新题",
+      "source_page": 6,
+      "questions": [
+        {
+          "id": "p1-12-q-01",
+          "text": "Have you made any crafts with paper?",
+          "source_page": 6
+        },
+        {
+          "id": "p1-12-q-02",
+          "text": "What did you like to do with paper as a child?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-12-q-03",
+          "text": "Do you still write physical letters?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-12-q-04",
+          "text": "Do people still keep handwritten letters today?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-12-q-05",
+          "text": "Do you carry paper and pens with you when you go out?",
+          "source_page": 7
+        }
+      ]
+    },
+    {
+      "id": "p1-13",
+      "title": "Fruit and vegetables 水果和蔬菜",
+      "status": "新题",
+      "source_page": 7,
+      "questions": [
+        {
+          "id": "p1-13-q-01",
+          "text": "How often do you eat fruit and vegetables?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-13-q-02",
+          "text": "Where do you usually buy fruit and vegetables?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-13-q-03",
+          "text": "What kind of fruits and vegetables do you dislike?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-13-q-04",
+          "text": "Were there any kind of fruits and vegetables you disliked as a child?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-13-q-05",
+          "text": "Do people in your country like planting vegetables?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-13-q-06",
+          "text": "Do you like eating vegetables?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-13-q-07",
+          "text": "Did you like eating vegetables when you were a child?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-13-q-08",
+          "text": "Do people often grow vegetables by themselves?",
+          "source_page": 7
+        }
+      ]
+    },
+    {
+      "id": "p1-14",
+      "title": "Politeness 礼貌",
+      "status": "新题",
+      "source_page": 7,
+      "questions": [
+        {
+          "id": "p1-14-q-01",
+          "text": "How did you learn to be polite as a child?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-14-q-02",
+          "text": "Do you think being polite is very important?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-14-q-03",
+          "text": "On what occasions should we be polite?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-14-q-04",
+          "text": "What did you do to show your politeness as a child?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-14-q-05",
+          "text": "Who taught you to be polite when you were young?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-14-q-06",
+          "text": "Do you think people are as polite today as they were in the past?",
+          "source_page": 7
+        }
+      ]
+    },
+    {
+      "id": "p1-15",
+      "title": "Tiredness 疲倦",
+      "status": "新题",
+      "source_page": 7,
+      "questions": [
+        {
+          "id": "p1-15-q-01",
+          "text": "Do you often get tired?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-15-q-02",
+          "text": "When would you feel tired?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-15-q-03",
+          "text": "What do you do when you feel tired?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-15-q-04",
+          "text": "When you feel tired, do you still go out with your friends?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-15-q-05",
+          "text": "Do you often feel tired?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-15-q-06",
+          "text": "Do you think you get enough rest?",
+          "source_page": 7
+        },
+        {
+          "id": "p1-15-q-07",
+          "text": "Whom do you usually talk to when you feel mentally tired?",
+          "source_page": 7
+        }
+      ]
+    },
+    {
+      "id": "p1-16",
+      "title": "Rubbish and recycling 垃圾与回收",
+      "status": "新题",
+      "source_page": 8,
+      "questions": [
+        {
+          "id": "p1-16-q-01",
+          "text": "Is waste sorting common in your country?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-16-q-02",
+          "text": "Did you recycle when you were a kid?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-16-q-03",
+          "text": "What do you do when you see rubbish on the street?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-16-q-04",
+          "text": "How do you recycle things like paper and plastic?",
+          "source_page": 8
+        }
+      ]
+    },
+    {
+      "id": "p1-17",
+      "title": "Travelling 旅行",
+      "status": "新题",
+      "source_page": 8,
+      "questions": [
+        {
+          "id": "p1-17-q-01",
+          "text": "Do you prefer to sit by the window when travelling?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-17-q-02",
+          "text": "Did you have a long journey with your family as a child?",
+          "source_page": 8
+        }
+      ]
+    },
+    {
+      "id": "p1-18",
+      "title": "Advertisement 广告",
+      "status": "新题",
+      "source_page": 8,
+      "questions": [
+        {
+          "id": "p1-18-q-01",
+          "text": "Have you ever bought something because of an advertisement?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-18-q-02",
+          "text": "Do you often see advertisements when you are on your phone or computer?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-18-q-03",
+          "text": "Is there an advertisement that made an impression on you when you were a child?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-18-q-04",
+          "text": "Do you see a lot of advertising on trains or other transport?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-18-q-05",
+          "text": "Do you like advertisements?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-18-q-06",
+          "text": "What kind of advertising do you like?",
+          "source_page": 8
+        }
+      ]
+    },
+    {
+      "id": "p1-19",
+      "title": "Friends 朋友",
+      "status": "新题",
+      "source_page": 8,
+      "questions": [
+        {
+          "id": "p1-19-q-01",
+          "text": "Is there a difference between where you meet friends now and where you used to meet them in the past?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-19-q-02",
+          "text": "Why are some places suitable for meeting while others are not?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-19-q-03",
+          "text": "Do you prefer to spend time with one friend or with a group of friends?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-19-q-04",
+          "text": "Would you invite friends to your home?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-19-q-05",
+          "text": "How important are friends to you?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-19-q-06",
+          "text": "Do you often go out with your friends?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-19-q-07",
+          "text": "Where do you often meet each other?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-19-q-08",
+          "text": "What do you usually do with your friends?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-19-q-09",
+          "text": "Do you have a friend you have known for a long time?",
+          "source_page": 8
+        }
+      ]
+    },
+    {
+      "id": "p1-20",
+      "title": "Shoes 鞋子",
+      "status": "新题",
+      "source_page": 8,
+      "questions": [
+        {
+          "id": "p1-20-q-01",
+          "text": "Do you like buying shoes? How often?",
+          "source_page": 8
+        },
+        {
+          "id": "p1-20-q-02",
+          "text": "Have you ever bought shoes online?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-20-q-03",
+          "text": "How much money do you usually spend on shoes?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-20-q-04",
+          "text": "Which do you prefer, fashionable shoes or comfortable shoes?",
+          "source_page": 9
+        }
+      ]
+    },
+    {
+      "id": "p1-21",
+      "title": "Name 名字",
+      "status": "新题",
+      "source_page": 9,
+      "questions": [
+        {
+          "id": "p1-21-q-01",
+          "text": "Is it easy for you to remember people’s names?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-21-q-02",
+          "text": "How do you remember people’s names?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-21-q-03",
+          "text": "How do you feel when people can’t remember your name?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-21-q-04",
+          "text": "Do you often forget people’s names?",
+          "source_page": 9
+        }
+      ]
+    },
+    {
+      "id": "p1-22",
+      "title": "Watch 手表",
+      "status": "保留题",
+      "source_page": 9,
+      "questions": [
+        {
+          "id": "p1-22-q-01",
+          "text": "Do you wear a watch?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-22-q-02",
+          "text": "Have you ever got a watch as a gift?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-22-q-03",
+          "text": "Why do some people wear expensive watches?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-22-q-04",
+          "text": "Do you think it is important to wear a watch? Why?",
+          "source_page": 9
+        }
+      ]
+    },
+    {
+      "id": "p1-23",
+      "title": "Cars 汽车",
+      "status": "保留题",
+      "source_page": 9,
+      "questions": [
+        {
+          "id": "p1-23-q-01",
+          "text": "Will you buy an expensive car in the future?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-23-q-02",
+          "text": "Do you think car colours are important?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-23-q-03",
+          "text": "Did you enjoy traveling by car when you were a kid?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-23-q-04",
+          "text": "What types of cars do you like?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-23-q-05",
+          "text": "Do you prefer to be a driver or a passenger?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-23-q-06",
+          "text": "What do you usually do when there is a traffic jam?",
+          "source_page": 9
+        }
+      ]
+    },
+    {
+      "id": "p1-24",
+      "title": "Websites 网站",
+      "status": "保留题",
+      "source_page": 9,
+      "questions": [
+        {
+          "id": "p1-24-q-01",
+          "text": "Do you prefer getting information from websites or books?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-24-q-02",
+          "text": "Would you like to have your own website?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-24-q-03",
+          "text": "What kinds of websites do you often visit?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-24-q-04",
+          "text": "What is your favourite website?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-24-q-05",
+          "text": "Are there any changes to the websites you often visit?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-24-q-06",
+          "text": "What kinds of websites are popular in your country?",
+          "source_page": 9
+        },
+        {
+          "id": "p1-24-q-07",
+          "text": "What have you learned from websites that help with your life or studies?",
+          "source_page": 9
+        }
+      ]
+    },
+    {
+      "id": "p1-25",
+      "title": "Mirrors 镜子",
+      "status": "保留题",
+      "source_page": 10,
+      "questions": [
+        {
+          "id": "p1-25-q-01",
+          "text": "Do you like looking at yourself in the mirror? How often?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-25-q-02",
+          "text": "Have you ever bought mirrors?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-25-q-03",
+          "text": "Do you usually take a mirror with you?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-25-q-04",
+          "text": "Would you use mirrors to decorate your room?",
+          "source_page": 10
+        }
+      ]
+    },
+    {
+      "id": "p1-26",
+      "title": "Public gardens and parks 公园",
+      "status": "保留题",
+      "source_page": 10,
+      "questions": [
+        {
+          "id": "p1-26-q-01",
+          "text": "Did you like going to parks as a child?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-26-q-02",
+          "text": "Do you still like going to parks now?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-26-q-03",
+          "text": "Would you like to see more parks in your city?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-26-q-04",
+          "text": "Are there any parks you want to go to in the future?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-26-q-05",
+          "text": "Would you prefer to play in a personal garden or public garden?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-26-q-06",
+          "text": "How are the parks today different from those you visited as a kid?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-26-q-07",
+          "text": "What do you like to do when visiting a park?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-26-q-08",
+          "text": "Would you like to play in a public garden or park?",
+          "source_page": 10
+        }
+      ]
+    },
+    {
+      "id": "p1-27",
+      "title": "Shopping 购物",
+      "status": "保留题",
+      "source_page": 10,
+      "questions": [
+        {
+          "id": "p1-27-q-01",
+          "text": "How often do you go shopping?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-27-q-02",
+          "text": "Do you prefer online shopping or in-store shopping?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-27-q-03",
+          "text": "Have you ever returned anything you bought online?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-27-q-04",
+          "text": "Do you like shopping?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-27-q-05",
+          "text": "Do you compare prices when you shop? Why?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-27-q-06",
+          "text": "Is it difficult for you to make choices when you shop?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-27-q-07",
+          "text": "Do you think expensive products are always better than cheaper ones?",
+          "source_page": 10
+        }
+      ]
+    },
+    {
+      "id": "p1-28",
+      "title": "Tidiness 整洁",
+      "status": "保留题",
+      "source_page": 10,
+      "questions": [
+        {
+          "id": "p1-28-q-01",
+          "text": "Do you like to keep things tidy?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-28-q-02",
+          "text": "How do you keep your work or study space tidy?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-28-q-03",
+          "text": "Do you think that it is necessary to be tidy?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-28-q-04",
+          "text": "Did you keep your room tidy as a child?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-28-q-05",
+          "text": "Are you a tidy person now?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-28-q-06",
+          "text": "What do you think of those who don't care about tidiness?",
+          "source_page": 10
+        },
+        {
+          "id": "p1-28-q-07",
+          "text": "What do you think of those who are overly concerned about tidiness?",
+          "source_page": 11
+        }
+      ]
+    },
+    {
+      "id": "p1-29",
+      "title": "Music 音乐",
+      "status": "保留题",
+      "source_page": 11,
+      "questions": [
+        {
+          "id": "p1-29-q-01",
+          "text": "Do you prefer sad or happy music?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-29-q-02",
+          "text": "Does happy music make you feel more excited?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-29-q-03",
+          "text": "Have you taken any music classes?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-29-q-04",
+          "text": "Do you listen to music while doing other things?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-29-q-05",
+          "text": "Do you like music?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-29-q-06",
+          "text": "What kinds of music do you listen to?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-29-q-07",
+          "text": "Is it easy to learn music?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-29-q-08",
+          "text": "Do you learn music lessons at school?",
+          "source_page": 11
+        }
+      ]
+    },
+    {
+      "id": "p1-30",
+      "title": "Teachers 老师",
+      "status": "保留题",
+      "source_page": 11,
+      "questions": [
+        {
+          "id": "p1-30-q-01",
+          "text": "Do you like your primary school teachers more than your high school teachers?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-30-q-02",
+          "text": "Do you have a favorite teacher?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-30-q-03",
+          "text": "In what way has your favorite teacher helped you?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-30-q-04",
+          "text": "Are you still in touch with your primary school teachers?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-30-q-05",
+          "text": "Do you have a teacher from your past that you still remember?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-30-q-06",
+          "text": "Do you want to be a teacher in the future?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-30-q-07",
+          "text": "In what way has your favourite teacher helped you?",
+          "source_page": 11
+        }
+      ]
+    },
+    {
+      "id": "p1-31",
+      "title": "Social media 社交媒体",
+      "status": "保留题",
+      "source_page": 11,
+      "questions": [
+        {
+          "id": "p1-31-q-01",
+          "text": "Have you ever posted anything on social media?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-31-q-02",
+          "text": "When did you start using social media?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-31-q-03",
+          "text": "Do you think you spend too much time on social media?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-31-q-04",
+          "text": "Do your friends use social media?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-31-q-05",
+          "text": "What do people often do on social media?",
+          "source_page": 11
+        }
+      ]
+    },
+    {
+      "id": "p1-32",
+      "title": "Clothing 衣服",
+      "status": "保留题",
+      "source_page": 11,
+      "questions": [
+        {
+          "id": "p1-32-q-01",
+          "text": "Do you wear different styles of clothes on weekdays and weekends?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-32-q-02",
+          "text": "What color clothes do you like?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-32-q-03",
+          "text": "What kind of clothes do you like to wear?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-32-q-04",
+          "text": "Do you prefer to wear comfortable and casual clothes or smart clothes?",
+          "source_page": 11
+        },
+        {
+          "id": "p1-32-q-05",
+          "text": "Do you like wearing T-shirts?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-32-q-06",
+          "text": "Do you spend a lot of time choosing clothes?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-32-q-07",
+          "text": "What colour clothes do you like?",
+          "source_page": 12
+        }
+      ]
+    },
+    {
+      "id": "p1-33",
+      "title": "Films/cinemas 电影/电影院",
+      "status": "保留题",
+      "source_page": 12,
+      "questions": [
+        {
+          "id": "p1-33-q-01",
+          "text": "How often do you watch films?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-33-q-02",
+          "text": "Do you prefer to watch films at home or in the cinema?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-33-q-03",
+          "text": "What films do you like?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-33-q-04",
+          "text": "Did you often watch films when you were a child?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-33-q-05",
+          "text": "Did you ever go to the cinema alone as a child?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-33-q-06",
+          "text": "Do you often go to the cinema with your friends?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-33-q-07",
+          "text": "Do you think going to the cinema is a good way to spend time with friends?",
+          "source_page": 12
+        }
+      ]
+    },
+    {
+      "id": "p1-34",
+      "title": "Dream and ambition 梦想与抱负",
+      "status": "保留题",
+      "source_page": 12,
+      "questions": [
+        {
+          "id": "p1-34-q-01",
+          "text": "What was your childhood dream?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-34-q-02",
+          "text": "Are you the kind of person who sticks to dreams?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-34-q-03",
+          "text": "What is your dream job?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-34-q-04",
+          "text": "Do you think you are an ambitious person?",
+          "source_page": 12
+        }
+      ]
+    },
+    {
+      "id": "p1-35",
+      "title": "The city you live in 居住的城市",
+      "status": "保留题",
+      "source_page": 12,
+      "questions": [
+        {
+          "id": "p1-35-q-01",
+          "text": "Would you recommend your city to others?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-35-q-02",
+          "text": "What’s the weather like where you live?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-35-q-03",
+          "text": "Are there people of different ages living in this city?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-35-q-04",
+          "text": "Are the people friendly in the city?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-35-q-05",
+          "text": "Is the city friendly to children and old people?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-35-q-06",
+          "text": "Do you often see your neighbors?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-35-q-07",
+          "text": "What city do you live in?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-35-q-08",
+          "text": "Do you like this city? Why?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-35-q-09",
+          "text": "How long have you lived in this city?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-35-q-10",
+          "text": "Are there big changes in this city?",
+          "source_page": 12
+        },
+        {
+          "id": "p1-35-q-11",
+          "text": "Is this city your permanent residence?",
+          "source_page": 12
+        }
+      ]
+    },
+    {
+      "id": "p1-36",
+      "title": "Outer space and stars 外太空与星星",
+      "status": "保留题",
+      "source_page": 13,
+      "questions": [
+        {
+          "id": "p1-36-q-01",
+          "text": "Have you ever learnt about outer space and stars?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-36-q-02",
+          "text": "Do you like science fiction movies? Why?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-36-q-03",
+          "text": "Do you want to know more about outer space?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-36-q-04",
+          "text": "Do you want to go into outer space in the future?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-36-q-05",
+          "text": "Do you like science-fiction movies set in space?",
+          "source_page": 13
+        }
+      ]
+    },
+    {
+      "id": "p1-37",
+      "title": "Art 艺术",
+      "status": "保留题",
+      "source_page": 13,
+      "questions": [
+        {
+          "id": "p1-37-q-01",
+          "text": "Do you like art?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-37-q-02",
+          "text": "Do you like visiting art galleries?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-37-q-03",
+          "text": "Do you want to be an artist?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-37-q-04",
+          "text": "Do you like modern art or traditional art?",
+          "source_page": 13
+        }
+      ]
+    },
+    {
+      "id": "p1-38",
+      "title": "Singing 唱歌",
+      "status": "保留题",
+      "source_page": 13,
+      "questions": [
+        {
+          "id": "p1-38-q-01",
+          "text": "Do you like listening to others singing?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-38-q-02",
+          "text": "Have you ever taken a singing class?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-38-q-03",
+          "text": "Do you like singing? Why?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-38-q-04",
+          "text": "Have you ever learnt how to sing?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-38-q-05",
+          "text": "Who do you want to sing for?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-38-q-06",
+          "text": "Do you think singing can bring happiness to people?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-38-q-07",
+          "text": "Did you like singing when you were a child?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-38-q-08",
+          "text": "Do you enjoy singing in the car?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-38-q-09",
+          "text": "Did you learn to sing when you were at school?",
+          "source_page": 13
+        }
+      ]
+    },
+    {
+      "id": "p1-39",
+      "title": "Evening time 晚上",
+      "status": "保留题",
+      "source_page": 13,
+      "questions": [
+        {
+          "id": "p1-39-q-01",
+          "text": "What do you hate doing in the evening?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-39-q-02",
+          "text": "Do you like the morning or evening?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-39-q-03",
+          "text": "What do you usually do in the evening?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-39-q-04",
+          "text": "What did you do in the evening when you were little? Why?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-39-q-05",
+          "text": "Are there any differences between what you do in the evening now and what you did in the past?",
+          "source_page": 13
+        },
+        {
+          "id": "p1-39-q-06",
+          "text": "Do you spend your evenings doing the same things on both weekends and weekdays? Why?",
+          "source_page": 13
+        }
+      ]
+    },
+    {
+      "id": "p1-40",
+      "title": "Old buildings 老建筑",
+      "status": "保留题",
+      "source_page": 14,
+      "questions": [
+        {
+          "id": "p1-40-q-01",
+          "text": "Have you ever seen old buildings in the city?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-40-q-02",
+          "text": "Do you think we should preserve old buildings in cities?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-40-q-03",
+          "text": "Do you prefer living in an old building or a modern house?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-40-q-04",
+          "text": "Are there any old buildings you want to see in the future? Why?",
+          "source_page": 14
+        }
+      ]
+    },
+    {
+      "id": "p1-41",
+      "title": "Sports programs 体育节目",
+      "status": "保留题",
+      "source_page": 14,
+      "questions": [
+        {
+          "id": "p1-41-q-01",
+          "text": "Do you like watching sports programs on TV?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-41-q-02",
+          "text": "Do you like to watch live sports games?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-41-q-03",
+          "text": "Who do you like to watch sports games with?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-41-q-04",
+          "text": "What kinds of games do you expect to watch in the future?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-41-q-05",
+          "text": "Do you prefer to watch sports games alone or with a group of friends?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-41-q-06",
+          "text": "Have you ever watched a sports game in a stadium?",
+          "source_page": 14
+        }
+      ]
+    },
+    {
+      "id": "p1-42",
+      "title": "Science 科学",
+      "status": "保留题",
+      "source_page": 14,
+      "questions": [
+        {
+          "id": "p1-42-q-01",
+          "text": "Do you like science?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-42-q-02",
+          "text": "When did you start to learn about science?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-42-q-03",
+          "text": "Which science subject is interesting to you?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-42-q-04",
+          "text": "What kinds of interesting things have you done with science?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-42-q-05",
+          "text": "Do you like watching science TV programs?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-42-q-06",
+          "text": "Do Chinese people often visit science museums?",
+          "source_page": 14
+        }
+      ]
+    },
+    {
+      "id": "p1-43",
+      "title": "Headphones 耳机",
+      "status": "保留题",
+      "source_page": 14,
+      "questions": [
+        {
+          "id": "p1-43-q-01",
+          "text": "Is wearing headphones comfortable?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-43-q-02",
+          "text": "Do you use headphones?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-43-q-03",
+          "text": "What type of headphones do you use?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-43-q-04",
+          "text": "When would you use headphones?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-43-q-05",
+          "text": "In what conditions would you not use headphones?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-43-q-06",
+          "text": "How often do you wear headphones?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-43-q-07",
+          "text": "Do you think headphones are useful?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-43-q-08",
+          "text": "Are headphones popular in your country?",
+          "source_page": 14
+        },
+        {
+          "id": "p1-43-q-09",
+          "text": "In what situations should people not wear headphones?",
+          "source_page": 14
+        }
+      ]
+    },
+    {
+      "id": "p1-44",
+      "title": "Jokes & Comedies 笑话与喜剧",
+      "status": "保留题",
+      "source_page": 15,
+      "questions": [
+        {
+          "id": "p1-44-q-01",
+          "text": "Are comedy shows popular in your country?",
+          "source_page": 15
+        },
+        {
+          "id": "p1-44-q-02",
+          "text": "Are you good at telling jokes?",
+          "source_page": 15
+        },
+        {
+          "id": "p1-44-q-03",
+          "text": "Do your friends like to tell jokes?",
+          "source_page": 15
+        },
+        {
+          "id": "p1-44-q-04",
+          "text": "Do you like to watch comedies?",
+          "source_page": 15
+        },
+        {
+          "id": "p1-44-q-05",
+          "text": "Have you ever watched a live show?",
+          "source_page": 15
+        }
+      ]
+    },
+    {
+      "id": "p1-45",
+      "title": "History 历史",
+      "status": "保留题",
+      "source_page": 15,
+      "questions": [
+        {
+          "id": "p1-45-q-01",
+          "text": "Did you like history when you were young?",
+          "source_page": 15
+        },
+        {
+          "id": "p1-45-q-02",
+          "text": "When was the last time you read about history?",
+          "source_page": 15
+        },
+        {
+          "id": "p1-45-q-03",
+          "text": "Do you like history?",
+          "source_page": 15
+        },
+        {
+          "id": "p1-45-q-04",
+          "text": "Have you ever been to historical museums?",
+          "source_page": 15
+        }
+      ]
+    },
+    {
+      "id": "p1-46",
+      "title": "Morning routines 早晨作息",
+      "status": "保留题",
+      "source_page": 15,
+      "questions": [
+        {
+          "id": "p1-46-q-01",
+          "text": "Do you like to get up early in the morning?",
+          "source_page": 15
+        },
+        {
+          "id": "p1-46-q-02",
+          "text": "What is your morning routine?",
+          "source_page": 15
+        },
+        {
+          "id": "p1-46-q-03",
+          "text": "Is breakfast important?",
+          "source_page": 15
+        },
+        {
+          "id": "p1-46-q-04",
+          "text": "What do you do right after getting up in the morning?",
+          "source_page": 15
+        }
+      ]
+    }
+  ],
+  "part2": [
+    {
+      "id": "p2-01",
+      "title": "一见想继续了解的人",
+      "status": "新题",
+      "category": "人物类",
+      "source_page": 16,
+      "prompt": "Describe a person you only met once recently and want to know more about",
+      "cue_points": [
+        "Who he/she is",
+        "When you met him/her",
+        "Why you want to know more about him/her",
+        "And explain how you feel about him/her"
+      ],
+      "part3": [
+        {
+          "id": "p2-01-p3-01",
+          "text": "What can we do to leave a good impression on people we meet for the first time?",
+          "source_page": 16
+        },
+        {
+          "id": "p2-01-p3-02",
+          "text": "What should we not talk about when we meet a person for the first time?",
+          "source_page": 16
+        },
+        {
+          "id": "p2-01-p3-03",
+          "text": "How do people make friends in China?",
+          "source_page": 16
+        },
+        {
+          "id": "p2-01-p3-04",
+          "text": "On what occasions do people like to make friends?",
+          "source_page": 16
+        },
+        {
+          "id": "p2-01-p3-05",
+          "text": "Is it important to have the same hobbies and interests when making friends?",
+          "source_page": 16
+        },
+        {
+          "id": "p2-01-p3-06",
+          "text": "What qualities make true friends?",
+          "source_page": 16
+        }
+      ]
+    },
+    {
+      "id": "p2-02",
+      "title": "帮别人提升健康的人",
+      "status": "新题",
+      "category": "人物类",
+      "source_page": 16,
+      "prompt": "Describe a person whose health and fitness you have helped to improve",
+      "cue_points": [
+        "Who this person was",
+        "Why you helped him/her",
+        "How you helped him/her",
+        "And explain whether it was easy or difficult"
+      ],
+      "part3": [
+        {
+          "id": "p2-02-p3-01",
+          "text": "Which group pays more attention to health, young people or old people?",
+          "source_page": 16
+        },
+        {
+          "id": "p2-02-p3-02",
+          "text": "What effect does stress have on health?",
+          "source_page": 17
+        }
+      ]
+    },
+    {
+      "id": "p2-03",
+      "title": "教你新技能的人",
+      "status": "新题",
+      "category": "人物类",
+      "source_page": 17,
+      "prompt": "Describe a person who taught you a new skill",
+      "cue_points": [
+        "Who this person was",
+        "What the skill was",
+        "How you learned it",
+        "And explain how you felt about this person"
+      ],
+      "part3": [
+        {
+          "id": "p2-03-p3-01",
+          "text": "Why should children learn new skills?",
+          "source_page": 17
+        },
+        {
+          "id": "p2-03-p3-02",
+          "text": "Where can children learn new skills?",
+          "source_page": 17
+        },
+        {
+          "id": "p2-03-p3-03",
+          "text": "How can parents and teachers teach children new skills?",
+          "source_page": 17
+        },
+        {
+          "id": "p2-03-p3-04",
+          "text": "How do adults learn a new skill?",
+          "source_page": 17
+        },
+        {
+          "id": "p2-03-p3-05",
+          "text": "What are the differences between learning from a teacher and learning by oneself?",
+          "source_page": 17
+        },
+        {
+          "id": "p2-03-p3-06",
+          "text": "Why is self-discipline important when learning a new skill?",
+          "source_page": 17
+        }
+      ]
+    },
+    {
+      "id": "p2-04",
+      "title": "学习并喜欢历史的人",
+      "status": "新题",
+      "category": "人物类",
+      "source_page": 17,
+      "prompt": "Describe a person who learns history and loves history",
+      "cue_points": [
+        "Who this person is",
+        "How he/she learns history",
+        "Why he/she loves history",
+        "And explain how you feel about him/her"
+      ],
+      "part3": [
+        {
+          "id": "p2-04-p3-01",
+          "text": "Do you think children should begin learning history from an early age?",
+          "source_page": 17
+        },
+        {
+          "id": "p2-04-p3-02",
+          "text": "At what age do you think people should begin to learn history?",
+          "source_page": 17
+        },
+        {
+          "id": "p2-04-p3-03",
+          "text": "How do children learn history before they attend school?",
+          "source_page": 17
+        },
+        {
+          "id": "p2-04-p3-04",
+          "text": "Is it important to learn how people in the past lived their lives?",
+          "source_page": 17
+        },
+        {
+          "id": "p2-04-p3-05",
+          "text": "Do you think people should learn ancient history before learning modern history?",
+          "source_page": 17
+        },
+        {
+          "id": "p2-04-p3-06",
+          "text": "Besides big historical events, what else is important when learning history?",
+          "source_page": 17
+        }
+      ]
+    },
+    {
+      "id": "p2-05",
+      "title": "擅长做手工的人",
+      "status": "新题",
+      "category": "人物类",
+      "source_page": 18,
+      "prompt": "Describe a person who is good at making things by hand",
+      "cue_points": [
+        "Who this person is",
+        "What he/she makes",
+        "What materials or technologies he/she uses",
+        "And why you think this person is good at making things by hand"
+      ],
+      "part3": [
+        {
+          "id": "p2-05-p3-01",
+          "text": "Do you think art classes are important for children?",
+          "source_page": 18
+        },
+        {
+          "id": "p2-05-p3-02",
+          "text": "Why do some children enjoy making things by hand?",
+          "source_page": 18
+        },
+        {
+          "id": "p2-05-p3-03",
+          "text": "Do children these days still like doing arts and crafts?",
+          "source_page": 18
+        },
+        {
+          "id": "p2-05-p3-04",
+          "text": "What impact can artistic buildings have on society?",
+          "source_page": 18
+        },
+        {
+          "id": "p2-05-p3-05",
+          "text": "Is it good to have creative people in a team?",
+          "source_page": 18
+        },
+        {
+          "id": "p2-05-p3-06",
+          "text": "Does art, like music or theater, have an impact on society?",
+          "source_page": 18
+        }
+      ]
+    },
+    {
+      "id": "p2-06",
+      "title": "喜欢拍照的人",
+      "status": "新题",
+      "category": "人物类",
+      "source_page": 18,
+      "prompt": "Describe a person you know who really likes taking photos",
+      "cue_points": [
+        "Who the person is",
+        "When and how you got to know him/her",
+        "Where he/she takes photos",
+        "And explain how you feel about him/her"
+      ],
+      "part3": [
+        {
+          "id": "p2-06-p3-01",
+          "text": "Why are some people keen on taking photos?",
+          "source_page": 18
+        },
+        {
+          "id": "p2-06-p3-02",
+          "text": "What kind of photos do people often take?",
+          "source_page": 18
+        },
+        {
+          "id": "p2-06-p3-03",
+          "text": "Do you think it’s ok to take photos everywhere?",
+          "source_page": 18
+        },
+        {
+          "id": "p2-06-p3-04",
+          "text": "What are the downsides of constantly taking photos while traveling?",
+          "source_page": 18
+        },
+        {
+          "id": "p2-06-p3-05",
+          "text": "Some people don’t mind others walking into their shot when they’re taking photos. What do you think?",
+          "source_page": 18
+        },
+        {
+          "id": "p2-06-p3-06",
+          "text": "When do people like taking photos?",
+          "source_page": 18
+        }
+      ]
+    },
+    {
+      "id": "p2-07",
+      "title": "有条理的人",
+      "status": "新题",
+      "category": "人物类",
+      "source_page": 19,
+      "prompt": "Describe a person you know who is very organized",
+      "cue_points": [
+        "Who this person is",
+        "What this person usually does to stay organized",
+        "In what situations you have noticed this quality",
+        "And explain why you think being organized is important to him/her"
+      ],
+      "part3": [
+        {
+          "id": "p2-07-p3-01",
+          "text": "Why is it important for people to be organized?",
+          "source_page": 19
+        },
+        {
+          "id": "p2-07-p3-02",
+          "text": "Do you think children should learn to be organized from a young age?",
+          "source_page": 19
+        },
+        {
+          "id": "p2-07-p3-03",
+          "text": "Are organized people more likely to be successful at work or in their studies?",
+          "source_page": 19
+        },
+        {
+          "id": "p2-07-p3-04",
+          "text": "What can people do to become more organized?",
+          "source_page": 19
+        },
+        {
+          "id": "p2-07-p3-05",
+          "text": "Should parents teach their children to be organized?",
+          "source_page": 19
+        },
+        {
+          "id": "p2-07-p3-06",
+          "text": "Do you think it is important for managers to be well organized?",
+          "source_page": 19
+        }
+      ]
+    },
+    {
+      "id": "p2-08",
+      "title": "快乐人士",
+      "status": "新题",
+      "category": "人物类",
+      "source_page": 19,
+      "prompt": "Describe a happy person you know",
+      "cue_points": [
+        "Who this person is",
+        "What he/she is like",
+        "How he/she shows happiness",
+        "And explain why you think he/she is a happy person"
+      ],
+      "part3": [
+        {
+          "id": "p2-08-p3-01",
+          "text": "Should teachers know what children are doing all the time?",
+          "source_page": 19
+        },
+        {
+          "id": "p2-08-p3-02",
+          "text": "Do you think teachers are able to spot the unhappy children?",
+          "source_page": 19
+        },
+        {
+          "id": "p2-08-p3-03",
+          "text": "How can the arts spread positive emotions in society?",
+          "source_page": 19
+        },
+        {
+          "id": "p2-08-p3-04",
+          "text": "When do you think people are happiest?",
+          "source_page": 19
+        },
+        {
+          "id": "p2-08-p3-05",
+          "text": "What would make a student happy at school?",
+          "source_page": 19
+        },
+        {
+          "id": "p2-08-p3-06",
+          "text": "Do you think doing a job that you like is more important than other things?",
+          "source_page": 19
+        }
+      ]
+    },
+    {
+      "id": "p2-09",
+      "title": "本地名人",
+      "status": "新题",
+      "category": "人物类",
+      "source_page": 20,
+      "prompt": "Describe a famous person in your local area",
+      "cue_points": [
+        "Who this person is",
+        "What he/she has done",
+        "Why he/she is popular",
+        "And explain how you feel about this person"
+      ],
+      "part3": [
+        {
+          "id": "p2-09-p3-01",
+          "text": "Is it always good to be a popular student at school?",
+          "source_page": 20
+        },
+        {
+          "id": "p2-09-p3-02",
+          "text": "Why are some students popular?",
+          "source_page": 20
+        }
+      ]
+    },
+    {
+      "id": "p2-10",
+      "title": "做困难事情并成功的人",
+      "status": "新题",
+      "category": "人物类",
+      "source_page": 20,
+      "prompt": "Describe a person you know who did something difficult and was successful",
+      "cue_points": [
+        "Who this person is",
+        "What difficult thing this person did",
+        "Why this person was successful",
+        "And explain how you feel about this person"
+      ],
+      "part3": [
+        {
+          "id": "p2-10-p3-01",
+          "text": "Is it difficult to do business in today’s world?",
+          "source_page": 20
+        },
+        {
+          "id": "p2-10-p3-02",
+          "text": "How can companies help protect the environment?",
+          "source_page": 20
+        },
+        {
+          "id": "p2-10-p3-03",
+          "text": "Does money equal success?",
+          "source_page": 20
+        }
+      ]
+    },
+    {
+      "id": "p2-11",
+      "title": "尊敬的比你年长的人",
+      "status": "新题",
+      "category": "人物类",
+      "source_page": 20,
+      "prompt": "Describe someone who is older than you that you admire",
+      "cue_points": [
+        "Who this person is",
+        "How you knew this person",
+        "What kinds of things you like to do together",
+        "And explain how you feel about this person"
+      ],
+      "part3": [
+        {
+          "id": "p2-11-p3-01",
+          "text": "What can young and old people learn from each other?",
+          "source_page": 20
+        },
+        {
+          "id": "p2-11-p3-02",
+          "text": "Has old people’s life quality improved when compared to the past?",
+          "source_page": 21
+        },
+        {
+          "id": "p2-11-p3-03",
+          "text": "Why is there a generation gap between the young and the old?",
+          "source_page": 21
+        },
+        {
+          "id": "p2-11-p3-04",
+          "text": "What do old people usually do in their daily life?",
+          "source_page": 21
+        }
+      ]
+    },
+    {
+      "id": "p2-12",
+      "title": "受欢迎的人",
+      "status": "新题",
+      "category": "人物类",
+      "source_page": 21,
+      "prompt": "Describe a popular person",
+      "cue_points": [
+        "Who this person is",
+        "What kind of person he or she is",
+        "When you see him/her normally",
+        "And explain why you think this person is popular"
+      ],
+      "part3": [
+        {
+          "id": "p2-12-p3-01",
+          "text": "Why do people want to be popular?",
+          "source_page": 21
+        },
+        {
+          "id": "p2-12-p3-02",
+          "text": "Is it easier to become popular nowadays?",
+          "source_page": 21
+        },
+        {
+          "id": "p2-12-p3-03",
+          "text": "What are the qualities of being a good teacher?",
+          "source_page": 21
+        },
+        {
+          "id": "p2-12-p3-04",
+          "text": "Do you think good teachers are always popular among students?",
+          "source_page": 21
+        },
+        {
+          "id": "p2-12-p3-05",
+          "text": "Is it important for a teacher to be popular?",
+          "source_page": 21
+        },
+        {
+          "id": "p2-12-p3-06",
+          "text": "Why are some students popular in school?",
+          "source_page": 21
+        }
+      ]
+    },
+    {
+      "id": "p2-13",
+      "title": "钦佩的运动员",
+      "status": "新题",
+      "category": "人物类",
+      "source_page": 21,
+      "prompt": "Describe a successful sportsperson you admire",
+      "cue_points": [
+        "Who he/she is",
+        "What you know about him/her",
+        "What he/she is like in real life",
+        "What achievement he/she has made",
+        "And explain why you admire him/her"
+      ],
+      "part3": [
+        {
+          "id": "p2-13-p3-01",
+          "text": "Should students have physical education and do sports at school?",
+          "source_page": 21
+        },
+        {
+          "id": "p2-13-p3-02",
+          "text": "What qualities should an athlete have?",
+          "source_page": 21
+        },
+        {
+          "id": "p2-13-p3-03",
+          "text": "Is talent important in sports?",
+          "source_page": 21
+        },
+        {
+          "id": "p2-13-p3-04",
+          "text": "Is it easy to identify children's talents?",
+          "source_page": 21
+        },
+        {
+          "id": "p2-13-p3-05",
+          "text": "What is the most popular sport in your country?",
+          "source_page": 21
+        },
+        {
+          "id": "p2-13-p3-06",
+          "text": "Why are there so few top athletes?",
+          "source_page": 22
+        }
+      ]
+    },
+    {
+      "id": "p2-14",
+      "title": "擅长学习和说新语言的人",
+      "status": "保留题",
+      "category": "人物类",
+      "source_page": 22,
+      "prompt": "Describe a person who is good at learning and speaking new languages",
+      "cue_points": [
+        "How you got to know him/her",
+        "How he/she learns a new language",
+        "What languages he/she can speak",
+        "And explain how you feel about him/her"
+      ],
+      "part3": [
+        {
+          "id": "p2-14-p3-01",
+          "text": "Are there many people who can speak foreign languages in your country?",
+          "source_page": 22
+        },
+        {
+          "id": "p2-14-p3-02",
+          "text": "Does speaking other languages help at work?",
+          "source_page": 22
+        },
+        {
+          "id": "p2-14-p3-03",
+          "text": "Do people learn any languages other than English?",
+          "source_page": 22
+        },
+        {
+          "id": "p2-14-p3-04",
+          "text": "Why is it easier for children to learn new things than for adults?",
+          "source_page": 22
+        },
+        {
+          "id": "p2-14-p3-05",
+          "text": "How do people learn new things?",
+          "source_page": 22
+        },
+        {
+          "id": "p2-14-p3-06",
+          "text": "What is the most important thing for learning a language well?",
+          "source_page": 22
+        }
+      ]
+    },
+    {
+      "id": "p2-15",
+      "title": "想从事医疗行业的人",
+      "status": "保留题",
+      "category": "人物类",
+      "source_page": 22,
+      "prompt": "Describe a person you know who would like to choose a career in the medical field (e.g. a doctor, a nurse)",
+      "cue_points": [
+        "When you knew him/her",
+        "When he/she started to think about that",
+        "What he/she would like to do",
+        "And explain why he/she would like to choose this career"
+      ],
+      "part3": [
+        {
+          "id": "p2-15-p3-01",
+          "text": "Do you think being a doctor is easy or difficult?",
+          "source_page": 22
+        },
+        {
+          "id": "p2-15-p3-02",
+          "text": "Do you think learning biology is interesting for children?",
+          "source_page": 22
+        },
+        {
+          "id": "p2-15-p3-03",
+          "text": "Why do some children want to become doctors?",
+          "source_page": 22
+        },
+        {
+          "id": "p2-15-p3-04",
+          "text": "Do you think governments should put a large amount of money into medical research?",
+          "source_page": 22
+        },
+        {
+          "id": "p2-15-p3-05",
+          "text": "Why is some doctors' pay high and others' low?",
+          "source_page": 22
+        },
+        {
+          "id": "p2-15-p3-06",
+          "text": "Do you think doctors should be paid more?",
+          "source_page": 22
+        }
+      ]
+    },
+    {
+      "id": "p2-16",
+      "title": "拥有成功生意的人",
+      "status": "保留题",
+      "category": "人物类",
+      "source_page": 23,
+      "prompt": "Describe a person you know who has a successful business",
+      "cue_points": [
+        "Who this person is",
+        "How you got to know him/her",
+        "Why and how he/she started the business",
+        "What business he/she does",
+        "And explain why you think the business is successful"
+      ],
+      "part3": [
+        {
+          "id": "p2-16-p3-01",
+          "text": "Why do some people start their own business?",
+          "source_page": 23
+        },
+        {
+          "id": "p2-16-p3-02",
+          "text": "Should governments provide financial support to start-ups?",
+          "source_page": 23
+        },
+        {
+          "id": "p2-16-p3-03",
+          "text": "Do most people prefer shopping at big stores or small stores?",
+          "source_page": 23
+        },
+        {
+          "id": "p2-16-p3-04",
+          "text": "What makes a business successful?",
+          "source_page": 23
+        },
+        {
+          "id": "p2-16-p3-05",
+          "text": "What makes a business fail?",
+          "source_page": 23
+        },
+        {
+          "id": "p2-16-p3-06",
+          "text": "Is it easy to set up a new business in your country?",
+          "source_page": 23
+        }
+      ]
+    },
+    {
+      "id": "p2-17",
+      "title": "喜欢在家/花园种植物的人",
+      "status": "保留题",
+      "category": "人物类",
+      "source_page": 23,
+      "prompt": "Describe a person who loves to grow plants (e.g. vegetables, flowers) at home or in the garden",
+      "cue_points": [
+        "Who this person is",
+        "What plants he/she grows",
+        "How he/she grows the plants",
+        "And explain why he/she loves growing plants"
+      ],
+      "part3": [
+        {
+          "id": "p2-17-p3-01",
+          "text": "What are the advantages of growing vegetables or flowers at home?",
+          "source_page": 23
+        },
+        {
+          "id": "p2-17-p3-02",
+          "text": "Do many people grow vegetables or flowers at home in your country?",
+          "source_page": 23
+        },
+        {
+          "id": "p2-17-p3-03",
+          "text": "Is it easy to grow plants at home?",
+          "source_page": 23
+        },
+        {
+          "id": "p2-17-p3-04",
+          "text": "Why do some people like to grow plants?",
+          "source_page": 23
+        },
+        {
+          "id": "p2-17-p3-05",
+          "text": "Why do some people prefer to grow their own fruits and vegetables instead of buying them from the market?",
+          "source_page": 23
+        },
+        {
+          "id": "p2-17-p3-06",
+          "text": "Do you think students should learn to grow plants?",
+          "source_page": 23
+        }
+      ]
+    },
+    {
+      "id": "p2-18",
+      "title": "发小/童年好友",
+      "status": "保留题",
+      "category": "人物类",
+      "source_page": 24,
+      "prompt": "Describe a friend from your childhood",
+      "cue_points": [
+        "Who he/she is",
+        "Where and how you met each other",
+        "What you often did together",
+        "And explain what made you like him/her"
+      ],
+      "part3": [
+        {
+          "id": "p2-18-p3-01",
+          "text": "Do you still keep in touch with your friends from childhood? Why or why not?",
+          "source_page": 24
+        },
+        {
+          "id": "p2-18-p3-02",
+          "text": "How important is childhood friendship to children?",
+          "source_page": 24
+        },
+        {
+          "id": "p2-18-p3-03",
+          "text": "What do you think of communicating via social media?",
+          "source_page": 24
+        },
+        {
+          "id": "p2-18-p3-04",
+          "text": "Do you think online communication through social media will replace face-to-face communication?",
+          "source_page": 24
+        },
+        {
+          "id": "p2-18-p3-05",
+          "text": "What's the difference between having younger friends and older friends?",
+          "source_page": 24
+        },
+        {
+          "id": "p2-18-p3-06",
+          "text": "Has technology changed people's friendships? How?",
+          "source_page": 24
+        }
+      ]
+    },
+    {
+      "id": "p2-19",
+      "title": "在成功公司工作的人",
+      "status": "保留题",
+      "category": "人物类",
+      "source_page": 24,
+      "prompt": "Describe a person who works in a successful company",
+      "cue_points": [
+        "Who he/she is",
+        "What he/she does in the company",
+        "What business the company does",
+        "And explain why you think it is a successful company"
+      ],
+      "part3": [
+        {
+          "id": "p2-19-p3-01",
+          "text": "Do you think governments should provide financial support to companies?",
+          "source_page": 24
+        },
+        {
+          "id": "p2-19-p3-02",
+          "text": "Do you think companies should donate money to help society?",
+          "source_page": 24
+        },
+        {
+          "id": "p2-19-p3-03",
+          "text": "Do you think customer satisfaction is important for a company?",
+          "source_page": 24
+        }
+      ]
+    },
+    {
+      "id": "p2-20",
+      "title": "遇到困难但最终成功的人",
+      "status": "待确认",
+      "category": "人物类",
+      "source_page": 24,
+      "prompt": "Describe a person who met difficulties but succeeded",
+      "cue_points": [
+        "Who this person is",
+        "What difficulties he met",
+        "How he overcame the difficulties",
+        "And explain how you feel about him"
+      ],
+      "part3": [
+        {
+          "id": "p2-20-p3-01",
+          "text": "In your country, what industry is it easier to be successful in?",
+          "source_page": 25
+        },
+        {
+          "id": "p2-20-p3-02",
+          "text": "What's the difference between ordinary people and successful people?",
+          "source_page": 25
+        },
+        {
+          "id": "p2-20-p3-03",
+          "text": "What are the factors leading to people's success?",
+          "source_page": 25
+        }
+      ]
+    },
+    {
+      "id": "p2-21",
+      "title": "机智解决问题的人",
+      "status": "待确认",
+      "category": "人物类",
+      "source_page": 25,
+      "prompt": "Describe a person who solved a problem in a smart way",
+      "cue_points": [
+        "Who this person is",
+        "What the problem was",
+        "How he/she solved it",
+        "And explain why you think he/she did it in a smart way"
+      ],
+      "part3": [
+        {
+          "id": "p2-21-p3-01",
+          "text": "Do you think smart children are happier than other children?",
+          "source_page": 25
+        },
+        {
+          "id": "p2-21-p3-02",
+          "text": "Is it important for schools to identify and develop each student's talents?",
+          "source_page": 25
+        },
+        {
+          "id": "p2-21-p3-03",
+          "text": "Do you think children are born smart or they learn to become smart?",
+          "source_page": 25
+        },
+        {
+          "id": "p2-21-p3-04",
+          "text": "How do children become smart at school?",
+          "source_page": 25
+        },
+        {
+          "id": "p2-21-p3-05",
+          "text": "Why are some people well-rounded and others only good at one thing?",
+          "source_page": 25
+        },
+        {
+          "id": "p2-21-p3-06",
+          "text": "Why does modern society need talents of all kinds?",
+          "source_page": 25
+        }
+      ]
+    },
+    {
+      "id": "p2-22",
+      "title": "去过的靠近自然的地方",
+      "status": "新题",
+      "category": "地点类",
+      "source_page": 25,
+      "prompt": "Describe somewhere near a natural place that you have been to",
+      "cue_points": [
+        "Where this place is",
+        "Who you went there with",
+        "Why you went there",
+        "And explain how you feel about the place"
+      ],
+      "part3": [
+        {
+          "id": "p2-22-p3-01",
+          "text": "Are there any natural attractions that are great to visit?",
+          "source_page": 26
+        },
+        {
+          "id": "p2-22-p3-02",
+          "text": "Do you think it is necessary to include natural spaces in a city?",
+          "source_page": 26
+        },
+        {
+          "id": "p2-22-p3-03",
+          "text": "Do you think people who live in natural places are more likely to protect it?",
+          "source_page": 26
+        }
+      ]
+    },
+    {
+      "id": "p2-23",
+      "title": "喜欢的公共建筑（如图书馆、购物中心）",
+      "status": "新题",
+      "category": "地点类",
+      "source_page": 26,
+      "prompt": "Describe a public building you enjoy visiting",
+      "cue_points": [
+        "Where it is",
+        "How you knew it",
+        "What it looks like",
+        "And explain why you enjoy visiting it"
+      ],
+      "part3": [
+        {
+          "id": "p2-23-p3-01",
+          "text": "Why do people visit historic buildings?",
+          "source_page": 26
+        },
+        {
+          "id": "p2-23-p3-02",
+          "text": "Should modern buildings replace traditional buildings?",
+          "source_page": 26
+        },
+        {
+          "id": "p2-23-p3-03",
+          "text": "Is it better to live in an apartment than in a house?",
+          "source_page": 26
+        },
+        {
+          "id": "p2-23-p3-04",
+          "text": "Is it important to protect historic buildings? Why?",
+          "source_page": 26
+        },
+        {
+          "id": "p2-23-p3-05",
+          "text": "Why is it hard to protect historic buildings?",
+          "source_page": 26
+        },
+        {
+          "id": "p2-23-p3-06",
+          "text": "Why do some people prefer to live in the countryside?",
+          "source_page": 26
+        }
+      ]
+    },
+    {
+      "id": "p2-24",
+      "title": "喜欢的城市自然之地",
+      "status": "新题",
+      "category": "地点类",
+      "source_page": 26,
+      "prompt": "Describe a natural place in your city that you enjoy visiting",
+      "cue_points": [
+        "Where it is",
+        "What it is like",
+        "How often you go there",
+        "Who you often go there with",
+        "And explain why you enjoy visiting there"
+      ],
+      "part3": [
+        {
+          "id": "p2-24-p3-01",
+          "text": "Do you think there should be many natural places in cities?",
+          "source_page": 27
+        },
+        {
+          "id": "p2-24-p3-02",
+          "text": "Do you think staying in a natural place would help change people’s mood?",
+          "source_page": 27
+        },
+        {
+          "id": "p2-24-p3-03",
+          "text": "Which is more important, protecting the environment or developing the economy?",
+          "source_page": 27
+        },
+        {
+          "id": "p2-24-p3-04",
+          "text": "What kind of people do you think enjoy being in nature?",
+          "source_page": 27
+        },
+        {
+          "id": "p2-24-p3-05",
+          "text": "Do you think people should spend more time in nature?",
+          "source_page": 27
+        },
+        {
+          "id": "p2-24-p3-06",
+          "text": "What can governments do to encourage people to spend more time in nature?",
+          "source_page": 27
+        }
+      ]
+    },
+    {
+      "id": "p2-25",
+      "title": "想再去一次的城市",
+      "status": "新题",
+      "category": "地点类",
+      "source_page": 27,
+      "prompt": "Describe a city that you have been to and would like to visit again",
+      "cue_points": [
+        "When you visited it",
+        "What you did there",
+        "What it was like",
+        "And explain why you would like to visit it again"
+      ],
+      "part3": [
+        {
+          "id": "p2-25-p3-01",
+          "text": "What’s the difference between the city and the countryside?",
+          "source_page": 27
+        },
+        {
+          "id": "p2-25-p3-02",
+          "text": "Some people say large cities are suitable for old people. What do you think?",
+          "source_page": 27
+        },
+        {
+          "id": "p2-25-p3-03",
+          "text": "Do you think it is possible that all of the population move to cities?",
+          "source_page": 27
+        },
+        {
+          "id": "p2-25-p3-04",
+          "text": "Do you think people in the countryside are friendlier than people in the city?",
+          "source_page": 27
+        },
+        {
+          "id": "p2-25-p3-05",
+          "text": "Are there any changes in your city?",
+          "source_page": 27
+        },
+        {
+          "id": "p2-25-p3-06",
+          "text": "What should the government do to improve citizens’ safety?",
+          "source_page": 27
+        }
+      ]
+    },
+    {
+      "id": "p2-26",
+      "title": "嘈杂的地方",
+      "status": "新题",
+      "category": "地点类",
+      "source_page": 27,
+      "prompt": "Describe a noisy place you have been to",
+      "cue_points": [
+        "Where it is",
+        "When you went there",
+        "What you did there",
+        "And explain why you feel it’s a noisy place"
+      ],
+      "part3": [
+        {
+          "id": "p2-26-p3-01",
+          "text": "Do you think it is good for children to make noise?",
+          "source_page": 28
+        },
+        {
+          "id": "p2-26-p3-02",
+          "text": "Should children not be allowed to make noise under any circumstances?",
+          "source_page": 28
+        },
+        {
+          "id": "p2-26-p3-03",
+          "text": "What kinds of noises are there in our life?",
+          "source_page": 28
+        },
+        {
+          "id": "p2-26-p3-04",
+          "text": "Which area is exposed to noise more, the city or the countryside?",
+          "source_page": 28
+        },
+        {
+          "id": "p2-26-p3-05",
+          "text": "How would people usually respond to noises in your country?",
+          "source_page": 28
+        },
+        {
+          "id": "p2-26-p3-06",
+          "text": "How can people consider others’ feelings when chatting in public?",
+          "source_page": 28
+        }
+      ]
+    },
+    {
+      "id": "p2-27",
+      "title": "拥挤的地方",
+      "status": "新题",
+      "category": "地点类",
+      "source_page": 28,
+      "prompt": "Describe a crowded place that you have visited",
+      "cue_points": [
+        "Where it was",
+        "When you went there",
+        "Who you went there with",
+        "What you did there",
+        "And how you felt about the experience"
+      ],
+      "part3": [
+        {
+          "id": "p2-27-p3-01",
+          "text": "Which cities in your country are particularly overcrowded?",
+          "source_page": 28
+        },
+        {
+          "id": "p2-27-p3-02",
+          "text": "Do you think cities will have more or less green space in the future?",
+          "source_page": 28
+        },
+        {
+          "id": "p2-27-p3-03",
+          "text": "Do you think people will use bicycles more or less in cities in the future?",
+          "source_page": 28
+        },
+        {
+          "id": "p2-27-p3-04",
+          "text": "Why do people go to crowded places?",
+          "source_page": 28
+        },
+        {
+          "id": "p2-27-p3-05",
+          "text": "Do you think there are some people who enjoy crowded places?",
+          "source_page": 28
+        },
+        {
+          "id": "p2-27-p3-06",
+          "text": "Do you think it is a good trend to have more big cities?",
+          "source_page": 28
+        }
+      ]
+    },
+    {
+      "id": "p2-28",
+      "title": "想推荐给他人的旅行地",
+      "status": "保留题",
+      "category": "地点类",
+      "source_page": 28,
+      "prompt": "Describe a place you have travelled to that you would like to recommend to others",
+      "cue_points": [
+        "What it is",
+        "Where it is",
+        "What you saw and did there",
+        "And explain why you would like to recommend it to others"
+      ],
+      "part3": [
+        {
+          "id": "p2-28-p3-01",
+          "text": "Where do people in your country often go for holidays?",
+          "source_page": 28
+        },
+        {
+          "id": "p2-28-p3-02",
+          "text": "What is the ideal length for a holiday?",
+          "source_page": 29
+        },
+        {
+          "id": "p2-28-p3-03",
+          "text": "How do people usually plan holidays?",
+          "source_page": 29
+        },
+        {
+          "id": "p2-28-p3-04",
+          "text": "Is it important to plan a holiday ahead?",
+          "source_page": 29
+        },
+        {
+          "id": "p2-28-p3-05",
+          "text": "Why do many countries try to attract people to visit?",
+          "source_page": 29
+        },
+        {
+          "id": "p2-28-p3-06",
+          "text": "How do people decide when to travel?",
+          "source_page": 29
+        }
+      ]
+    },
+    {
+      "id": "p2-29",
+      "title": "喜欢或不喜欢的高楼",
+      "status": "保留题",
+      "category": "地点类",
+      "source_page": 29,
+      "prompt": "Describe a tall building you like or dislike",
+      "cue_points": [
+        "What it is used for",
+        "Where it is",
+        "What it looks like",
+        "And explain why you like/dislike it"
+      ],
+      "part3": [
+        {
+          "id": "p2-29-p3-01",
+          "text": "Are there many tall buildings in your country?",
+          "source_page": 29
+        },
+        {
+          "id": "p2-29-p3-02",
+          "text": "What are the differences between those tall buildings in your country?",
+          "source_page": 29
+        },
+        {
+          "id": "p2-29-p3-03",
+          "text": "Why are different places laid out and designed differently?",
+          "source_page": 29
+        },
+        {
+          "id": "p2-29-p3-04",
+          "text": "What are the advantages of living in tall buildings?",
+          "source_page": 29
+        },
+        {
+          "id": "p2-29-p3-05",
+          "text": "Why do some people like to remodel and decorate their homes themselves?",
+          "source_page": 29
+        },
+        {
+          "id": "p2-29-p3-06",
+          "text": "What kind of interior design style do most people like?",
+          "source_page": 29
+        }
+      ]
+    },
+    {
+      "id": "p2-30",
+      "title": "无聊的地方",
+      "status": "保留题",
+      "category": "地点类",
+      "source_page": 29,
+      "prompt": "Describe a boring place",
+      "cue_points": [
+        "Where it is",
+        "Who you went there with",
+        "What you did there",
+        "And explain why you think it is a boring place"
+      ],
+      "part3": [
+        {
+          "id": "p2-30-p3-01",
+          "text": "Why do most children think education is boring?",
+          "source_page": 29
+        },
+        {
+          "id": "p2-30-p3-02",
+          "text": "Why aren't young people willing to listen to the experiences of older people?",
+          "source_page": 29
+        },
+        {
+          "id": "p2-30-p3-03",
+          "text": "What can people do when they feel bored?",
+          "source_page": 29
+        },
+        {
+          "id": "p2-30-p3-04",
+          "text": "Why are some teachers' classes boring? Are there any solutions?",
+          "source_page": 29
+        },
+        {
+          "id": "p2-30-p3-05",
+          "text": "Why do some young people feel bored when talking with old people?",
+          "source_page": 30
+        },
+        {
+          "id": "p2-30-p3-06",
+          "text": "Do most people think news about celebrities is boring?",
+          "source_page": 30
+        }
+      ]
+    },
+    {
+      "id": "p2-31",
+      "title": "喜欢拜访但不想住的家",
+      "status": "保留题",
+      "category": "地点类",
+      "source_page": 30,
+      "prompt": "Describe a home that you like to visit but do not want to live in",
+      "cue_points": [
+        "Where it is",
+        "What it is like",
+        "Why you like to visit it",
+        "And explain why you would not like to live there"
+      ],
+      "part3": [
+        {
+          "id": "p2-31-p3-01",
+          "text": "Do Chinese people like to visit others' homes?",
+          "source_page": 30
+        },
+        {
+          "id": "p2-31-p3-02",
+          "text": "What do Chinese people do when they visit others?",
+          "source_page": 30
+        },
+        {
+          "id": "p2-31-p3-03",
+          "text": "What kind of place do people in your country like to live in?",
+          "source_page": 30
+        },
+        {
+          "id": "p2-31-p3-04",
+          "text": "What's the difference between homes in cities and those in the countryside?",
+          "source_page": 30
+        },
+        {
+          "id": "p2-31-p3-05",
+          "text": "What kind of gifts do people usually bring when they visit others?",
+          "source_page": 30
+        },
+        {
+          "id": "p2-31-p3-06",
+          "text": "How often do you visit your relatives or friends?",
+          "source_page": 30
+        }
+      ]
+    },
+    {
+      "id": "p2-32",
+      "title": "国内重要的河流/湖泊",
+      "status": "保留题",
+      "category": "地点类",
+      "source_page": 30,
+      "prompt": "Describe an important river/lake in your country",
+      "cue_points": [
+        "Where it is located",
+        "How big/long it is",
+        "What it looks like",
+        "And explain why it is important"
+      ],
+      "part3": [
+        {
+          "id": "p2-32-p3-01",
+          "text": "Are rivers and lakes important to a country?",
+          "source_page": 30
+        },
+        {
+          "id": "p2-32-p3-02",
+          "text": "What are the popular water sports in your country?",
+          "source_page": 30
+        },
+        {
+          "id": "p2-32-p3-03",
+          "text": "Are rivers and lakes good for transport? Why?",
+          "source_page": 30
+        },
+        {
+          "id": "p2-32-p3-04",
+          "text": "How do rivers and lakes affect local tourism?",
+          "source_page": 30
+        },
+        {
+          "id": "p2-32-p3-05",
+          "text": "Do you think rivers and lakes attract tourists?",
+          "source_page": 30
+        },
+        {
+          "id": "p2-32-p3-06",
+          "text": "How can rivers and lakes benefit local people?",
+          "source_page": 30
+        }
+      ]
+    },
+    {
+      "id": "p2-33",
+      "title": "空闲时想去的地方",
+      "status": "保留题",
+      "category": "地点类",
+      "source_page": 31,
+      "prompt": "Describe a place you would like to visit in your free time",
+      "cue_points": [
+        "Where it is",
+        "What you will do there",
+        "How long you will stay there",
+        "And explain why you would like to visit it"
+      ],
+      "part3": [
+        {
+          "id": "p2-33-p3-01",
+          "text": "Why do you think some people choose not to travel abroad?",
+          "source_page": 31
+        },
+        {
+          "id": "p2-33-p3-02",
+          "text": "Do you think a gap period in life is important?",
+          "source_page": 31
+        }
+      ]
+    },
+    {
+      "id": "p2-34",
+      "title": "公共场所丢东西",
+      "status": "新题",
+      "category": "事件/经历类",
+      "source_page": 31,
+      "prompt": "Describe an occasion that you lost something in public",
+      "cue_points": [
+        "What you lost",
+        "When and where you lost it",
+        "What you did to find it",
+        "And explain how you felt about it"
+      ],
+      "part3": [
+        {
+          "id": "p2-34-p3-01",
+          "text": "What kinds of things do people usually lose?",
+          "source_page": 31
+        },
+        {
+          "id": "p2-34-p3-02",
+          "text": "What will people do when losing things?",
+          "source_page": 31
+        },
+        {
+          "id": "p2-34-p3-03",
+          "text": "Is it effective to offer rewards to find lost things?",
+          "source_page": 31
+        },
+        {
+          "id": "p2-34-p3-04",
+          "text": "What kinds of people may lose things often?",
+          "source_page": 31
+        },
+        {
+          "id": "p2-34-p3-05",
+          "text": "What can we do to reduce the possibility of losing things?",
+          "source_page": 31
+        },
+        {
+          "id": "p2-34-p3-06",
+          "text": "What do people often feel after losing things?",
+          "source_page": 31
+        }
+      ]
+    },
+    {
+      "id": "p2-35",
+      "title": "印象深刻的特殊活动聚会",
+      "status": "新题",
+      "category": "事件/经历类",
+      "source_page": 31,
+      "prompt": "Describe a party for a special event that impressed you a lot",
+      "cue_points": [
+        "When and where it was held",
+        "What the party was held for",
+        "How many people attended it",
+        "And explain why it impressed you a lot"
+      ],
+      "part3": [
+        {
+          "id": "p2-35-p3-01",
+          "text": "When do people like to hold a party?",
+          "source_page": 32
+        },
+        {
+          "id": "p2-35-p3-02",
+          "text": "Do you think people nowadays prefer attending big parties or small gatherings with close friends? Why?",
+          "source_page": 32
+        },
+        {
+          "id": "p2-35-p3-03",
+          "text": "Are there any differences between how young people and older people celebrate events with parties?",
+          "source_page": 32
+        },
+        {
+          "id": "p2-35-p3-04",
+          "text": "What special events are celebrated in your country?",
+          "source_page": 32
+        },
+        {
+          "id": "p2-35-p3-05",
+          "text": "Do you think it’s a waste of money for governments to celebrate national events?",
+          "source_page": 32
+        },
+        {
+          "id": "p2-35-p3-06",
+          "text": "What festivals are the most important for people in your country?",
+          "source_page": 32
+        }
+      ]
+    },
+    {
+      "id": "p2-36",
+      "title": "和朋友度过的愉快夜晚",
+      "status": "新题",
+      "category": "事件/经历类",
+      "source_page": 32,
+      "prompt": "Describe an enjoyable evening you had with your friends",
+      "cue_points": [
+        "When and where it was",
+        "What you did",
+        "Who you spent the evening with",
+        "And explain why it was enjoyable"
+      ],
+      "part3": [
+        {
+          "id": "p2-36-p3-01",
+          "text": "How do people get along in a big family?",
+          "source_page": 32
+        },
+        {
+          "id": "p2-36-p3-02",
+          "text": "What can we do to bring family members closer together?",
+          "source_page": 32
+        },
+        {
+          "id": "p2-36-p3-03",
+          "text": "What are the differences between young people’s leisure time activities and those of old people?",
+          "source_page": 32
+        },
+        {
+          "id": "p2-36-p3-04",
+          "text": "Do young people prefer spending time with family or with friends?",
+          "source_page": 32
+        },
+        {
+          "id": "p2-36-p3-05",
+          "text": "Do older people prefer spending time with family or with friends?",
+          "source_page": 32
+        },
+        {
+          "id": "p2-36-p3-06",
+          "text": "Why do people need friends?",
+          "source_page": 32
+        }
+      ]
+    },
+    {
+      "id": "p2-37",
+      "title": "听别人讲不感兴趣的事仍坚持听",
+      "status": "新题",
+      "category": "事件/经历类",
+      "source_page": 32,
+      "prompt": "Describe a time when someone talked about something you were not interested in but you kept listening",
+      "cue_points": [
+        "Who the person was",
+        "What he/she talked about",
+        "Why you kept listening",
+        "And explain how you felt about the experience"
+      ],
+      "part3": [
+        {
+          "id": "p2-37-p3-01",
+          "text": "What kind of topics do young people like to talk about today?",
+          "source_page": 33
+        },
+        {
+          "id": "p2-37-p3-02",
+          "text": "What would happen if the listener didn’t listen carefully?",
+          "source_page": 33
+        },
+        {
+          "id": "p2-37-p3-03",
+          "text": "How can we tell if a listener is listening carefully?",
+          "source_page": 33
+        }
+      ]
+    },
+    {
+      "id": "p2-38",
+      "title": "看过的名人采访",
+      "status": "新题",
+      "category": "事件/经历类",
+      "source_page": 33,
+      "prompt": "Describe a time you watched a famous person being interviewed",
+      "cue_points": [
+        "Who the famous person was",
+        "What the interview was about",
+        "When and where you watched the interview",
+        "And explain how you felt about the interview"
+      ],
+      "part3": [
+        {
+          "id": "p2-38-p3-01",
+          "text": "What kinds of people are frequently interviewed?",
+          "source_page": 33
+        },
+        {
+          "id": "p2-38-p3-02",
+          "text": "What kinds of things do famous people often say in an interview?",
+          "source_page": 33
+        },
+        {
+          "id": "p2-38-p3-03",
+          "text": "What can we do to get a job interview?",
+          "source_page": 33
+        },
+        {
+          "id": "p2-38-p3-04",
+          "text": "What should people do to prepare for a job interview?",
+          "source_page": 33
+        },
+        {
+          "id": "p2-38-p3-05",
+          "text": "Why do we need to attend interviews when applying for jobs?",
+          "source_page": 33
+        },
+        {
+          "id": "p2-38-p3-06",
+          "text": "What should people wear to a job interview?",
+          "source_page": 33
+        }
+      ]
+    },
+    {
+      "id": "p2-39",
+      "title": "改变重要决定",
+      "status": "新题",
+      "category": "事件/经历类",
+      "source_page": 33,
+      "prompt": "Describe a time when you changed an important decision of yours",
+      "cue_points": [
+        "When you changed the decision",
+        "What the original decision was",
+        "Why you changed it",
+        "And explain how you felt about the experience"
+      ],
+      "part3": [
+        {
+          "id": "p2-39-p3-01",
+          "text": "When do most children begin to make their own decisions?",
+          "source_page": 34
+        }
+      ]
+    },
+    {
+      "id": "p2-40",
+      "title": "在商店获得优质服务",
+      "status": "新题",
+      "category": "事件/经历类",
+      "source_page": 34,
+      "prompt": "Describe a time when you received good service in a shop/store",
+      "cue_points": [
+        "Where the shop is",
+        "When you went to the shop",
+        "What service you received from the staff",
+        "And explain how you felt about the service"
+      ],
+      "part3": [
+        {
+          "id": "p2-40-p3-01",
+          "text": "Why are shopping malls so popular in China?",
+          "source_page": 34
+        },
+        {
+          "id": "p2-40-p3-02",
+          "text": "What are the advantages and disadvantages of shopping in small shops?",
+          "source_page": 34
+        },
+        {
+          "id": "p2-40-p3-03",
+          "text": "Why do some people not like shopping in small shops?",
+          "source_page": 34
+        },
+        {
+          "id": "p2-40-p3-04",
+          "text": "What are the differences between online shopping and in-store shopping?",
+          "source_page": 34
+        },
+        {
+          "id": "p2-40-p3-05",
+          "text": "What are the advantages and disadvantages of shopping online?",
+          "source_page": 34
+        },
+        {
+          "id": "p2-40-p3-06",
+          "text": "Can consumption drive economic growth?",
+          "source_page": 34
+        }
+      ]
+    },
+    {
+      "id": "p2-41",
+      "title": "认为浪费时间的日常活动",
+      "status": "新题",
+      "category": "事件/经历类",
+      "source_page": 34,
+      "prompt": "Describe an activity you do regularly that you think is a waste of time",
+      "cue_points": [
+        "What it is",
+        "When you usually do it",
+        "Why you do it",
+        "And explain why you think it is a waste of time"
+      ],
+      "part3": [
+        {
+          "id": "p2-41-p3-01",
+          "text": "How do you balance life and work?",
+          "source_page": 34
+        },
+        {
+          "id": "p2-41-p3-02",
+          "text": "Will you continue doing something when you are aware that it’s a waste of time?",
+          "source_page": 34
+        },
+        {
+          "id": "p2-41-p3-03",
+          "text": "What kinds of things make people feel pressured?",
+          "source_page": 34
+        },
+        {
+          "id": "p2-41-p3-04",
+          "text": "Why do some people refuse to abide by rules?",
+          "source_page": 34
+        }
+      ]
+    },
+    {
+      "id": "p2-42",
+      "title": "对结果满意的重要决定",
+      "status": "新题",
+      "category": "事件/经历类",
+      "source_page": 35,
+      "prompt": "Describe a time you made an important decision and were happy with the result",
+      "cue_points": [
+        "What the decision was",
+        "Why you made the decision",
+        "How easy it was for you to make the decision",
+        "And explain why you were happy with the result"
+      ],
+      "part3": [
+        {
+          "id": "p2-42-p3-01",
+          "text": "Which is better, to make a decision quickly or slowly?",
+          "source_page": 35
+        },
+        {
+          "id": "p2-42-p3-02",
+          "text": "Do you think most people's decisions are made in their 20s?",
+          "source_page": 35
+        },
+        {
+          "id": "p2-42-p3-03",
+          "text": "What if people in a group have different opinions on a decision?",
+          "source_page": 35
+        },
+        {
+          "id": "p2-42-p3-04",
+          "text": "What little decisions do people make every day?",
+          "source_page": 35
+        },
+        {
+          "id": "p2-42-p3-05",
+          "text": "Do you think it is a good idea to make a small decision every day?",
+          "source_page": 35
+        },
+        {
+          "id": "p2-42-p3-06",
+          "text": "How can we tell the difference between an important and an easy decision?",
+          "source_page": 35
+        }
+      ]
+    },
+    {
+      "id": "p2-43",
+      "title": "不喜欢但常走的短途旅行",
+      "status": "新题",
+      "category": "事件/经历类",
+      "source_page": 35,
+      "prompt": "Describe a short trip you often take but do not like",
+      "cue_points": [
+        "Where you go",
+        "When you go there",
+        "Why you go there",
+        "And explain why you do not like the trip"
+      ],
+      "part3": [
+        {
+          "id": "p2-43-p3-01",
+          "text": "Which is better for knowing more about a country? Travelling or reading books about it?",
+          "source_page": 35
+        },
+        {
+          "id": "p2-43-p3-02",
+          "text": "How much time do you think people should spend on a trip abroad?",
+          "source_page": 35
+        },
+        {
+          "id": "p2-43-p3-03",
+          "text": "Who prefers travelling abroad? The young or the old?",
+          "source_page": 35
+        },
+        {
+          "id": "p2-43-p3-04",
+          "text": "Do Chinese people like travelling abroad?",
+          "source_page": 35
+        },
+        {
+          "id": "p2-43-p3-05",
+          "text": "What are the benefits of travelling abroad?",
+          "source_page": 35
+        },
+        {
+          "id": "p2-43-p3-06",
+          "text": "What problems does it cause for transportation when everyone commutes at the same time?",
+          "source_page": 35
+        }
+      ]
+    },
+    {
+      "id": "p2-44",
+      "title": "近期做出的改变",
+      "status": "保留题",
+      "category": "事件/经历类",
+      "source_page": 36,
+      "prompt": "Describe a change that you made recently",
+      "cue_points": [
+        "What the change was",
+        "What caused the change",
+        "What you did for the change",
+        "And explain how you feel about the change"
+      ],
+      "part3": [
+        {
+          "id": "p2-44-p3-01",
+          "text": "Do you think it is good to change one's daily routine?",
+          "source_page": 36
+        },
+        {
+          "id": "p2-44-p3-02",
+          "text": "Do you think it is good to change jobs?",
+          "source_page": 36
+        },
+        {
+          "id": "p2-44-p3-03",
+          "text": "Is it good for people to get a job promotion?",
+          "source_page": 36
+        },
+        {
+          "id": "p2-44-p3-04",
+          "text": "Do people often make plans around their regular routines?",
+          "source_page": 36
+        },
+        {
+          "id": "p2-44-p3-05",
+          "text": "Who tend to change their daily routine more, young people or old people?",
+          "source_page": 36
+        }
+      ]
+    },
+    {
+      "id": "p2-45",
+      "title": "改变重要的想法",
+      "status": "保留题",
+      "category": "事件/经历类",
+      "source_page": 36,
+      "prompt": "Describe a time when you changed an important opinion of yours",
+      "cue_points": [
+        "When you changed your opinion",
+        "What the original opinion was",
+        "Why you changed it",
+        "And explain how you felt about the experience"
+      ],
+      "part3": [
+        {
+          "id": "p2-45-p3-01",
+          "text": "When do most children begin to have their own opinions?",
+          "source_page": 36
+        },
+        {
+          "id": "p2-45-p3-02",
+          "text": "Whose opinions are more important to children, their parents' or teachers'?",
+          "source_page": 36
+        },
+        {
+          "id": "p2-45-p3-03",
+          "text": "Do children communicate more with teachers or with parents?",
+          "source_page": 36
+        },
+        {
+          "id": "p2-45-p3-04",
+          "text": "Who do young people like to share opinions with?",
+          "source_page": 36
+        }
+      ]
+    },
+    {
+      "id": "p2-46",
+      "title": "发消息后很久没收到回复",
+      "status": "保留题",
+      "category": "事件/经历类",
+      "source_page": 36,
+      "prompt": "Describe a time when you sent a message or an email to someone but received no reply for a long time",
+      "cue_points": [
+        "Who you sent it to",
+        "What the message/email was about",
+        "Whether you finally received the reply",
+        "And explain how you felt about the experience"
+      ],
+      "part3": [
+        {
+          "id": "p2-46-p3-01",
+          "text": "In what situations do people spend a long time responding to others' messages?",
+          "source_page": 37
+        },
+        {
+          "id": "p2-46-p3-02",
+          "text": "In what situations do people not respond to messages at all?",
+          "source_page": 37
+        },
+        {
+          "id": "p2-46-p3-03",
+          "text": "What would you do if you did not receive a reply after sending out a message?",
+          "source_page": 37
+        },
+        {
+          "id": "p2-46-p3-04",
+          "text": "Why do some people prefer sending a message instead of making a call?",
+          "source_page": 37
+        },
+        {
+          "id": "p2-46-p3-05",
+          "text": "How do you show your respect in your messages?",
+          "source_page": 37
+        },
+        {
+          "id": "p2-46-p3-06",
+          "text": "Why do some people feel angry when others don't reply to their message?",
+          "source_page": 37
+        },
+        {
+          "id": "p2-46-p3-07",
+          "text": "In what situations do people not respond to messages right away?",
+          "source_page": 37
+        },
+        {
+          "id": "p2-46-p3-08",
+          "text": "Are you more polite when sending a message to a stranger than to a friend?",
+          "source_page": 37
+        }
+      ]
+    },
+    {
+      "id": "p2-47",
+      "title": "遇到的棘手科技问题",
+      "status": "保留题",
+      "category": "事件/经历类",
+      "source_page": 37,
+      "prompt": "Describe a challenging technological problem you faced",
+      "cue_points": [
+        "What the problem was",
+        "When and where you faced it",
+        "How challenging it was",
+        "And explain how you solved it"
+      ],
+      "part3": [
+        {
+          "id": "p2-47-p3-01",
+          "text": "What are the advantages and disadvantages of AI?",
+          "source_page": 37
+        },
+        {
+          "id": "p2-47-p3-02",
+          "text": "Do you think people today should learn about AI technology?",
+          "source_page": 37
+        },
+        {
+          "id": "p2-47-p3-03",
+          "text": "Should children learn to use AI?",
+          "source_page": 37
+        },
+        {
+          "id": "p2-47-p3-04",
+          "text": "How can AI help in our lives?",
+          "source_page": 37
+        },
+        {
+          "id": "p2-47-p3-05",
+          "text": "Do you think students are overly reliant on AI?",
+          "source_page": 37
+        },
+        {
+          "id": "p2-47-p3-06",
+          "text": "What can teachers do to stop students from relying too much on AI?",
+          "source_page": 37
+        }
+      ]
+    },
+    {
+      "id": "p2-48",
+      "title": "看过并喜欢的现场体育赛事",
+      "status": "保留题",
+      "category": "事件/经历类",
+      "source_page": 37,
+      "prompt": "Describe a live sports event you watched and liked",
+      "cue_points": [
+        "What it was",
+        "When and where you watched it",
+        "Who you watched it with",
+        "And explain why you liked it"
+      ],
+      "part3": [
+        {
+          "id": "p2-48-p3-01",
+          "text": "Why do some people like to watch sports events?",
+          "source_page": 38
+        },
+        {
+          "id": "p2-48-p3-02",
+          "text": "Where do people normally watch sports events?",
+          "source_page": 38
+        },
+        {
+          "id": "p2-48-p3-03",
+          "text": "What are the advantages of watching sports events online?",
+          "source_page": 38
+        },
+        {
+          "id": "p2-48-p3-04",
+          "text": "What sports matches are suitable for children to attend?",
+          "source_page": 38
+        },
+        {
+          "id": "p2-48-p3-05",
+          "text": "Why do some people spend a lot going to other countries to watch sports events?",
+          "source_page": 38
+        },
+        {
+          "id": "p2-48-p3-06",
+          "text": "What sports games are popular in your country?",
+          "source_page": 38
+        },
+        {
+          "id": "p2-48-p3-07",
+          "text": "What are the main differences between watching a sports event live in a stadium and watching it on TV?",
+          "source_page": 38
+        },
+        {
+          "id": "p2-48-p3-08",
+          "text": "What kinds of sports events are most popular to watch in your country?",
+          "source_page": 38
+        },
+        {
+          "id": "p2-48-p3-09",
+          "text": "What types of sports matches are suitable for children to watch?",
+          "source_page": 38
+        }
+      ]
+    },
+    {
+      "id": "p2-49",
+      "title": "团队合作经历",
+      "status": "保留题",
+      "category": "事件/经历类",
+      "source_page": 38,
+      "prompt": "Describe a time when you worked in a group",
+      "cue_points": [
+        "What you did",
+        "Who you worked with",
+        "What problems you faced",
+        "And explain why you worked in the group"
+      ],
+      "part3": [
+        {
+          "id": "p2-49-p3-01",
+          "text": "Why do some people prefer to work by themselves?",
+          "source_page": 38
+        },
+        {
+          "id": "p2-49-p3-02",
+          "text": "What should a leader do to make team members want to follow him or her?",
+          "source_page": 38
+        },
+        {
+          "id": "p2-49-p3-03",
+          "text": "Should students learn to do group work?",
+          "source_page": 38
+        },
+        {
+          "id": "p2-49-p3-04",
+          "text": "What group tasks are there in schools?",
+          "source_page": 38
+        },
+        {
+          "id": "p2-49-p3-05",
+          "text": "What advantages are there for students experiencing teamwork at school?",
+          "source_page": 38
+        },
+        {
+          "id": "p2-49-p3-06",
+          "text": "How can you tell if a person is a good leader?",
+          "source_page": 38
+        }
+      ]
+    },
+    {
+      "id": "p2-50",
+      "title": "近期不得不改变的计划",
+      "status": "保留题",
+      "category": "事件/经历类",
+      "source_page": 39,
+      "prompt": "Describe a plan that you had to change recently",
+      "cue_points": [
+        "When this happened",
+        "What made you change the plan",
+        "What the new plan was",
+        "And how you felt about the change"
+      ],
+      "part3": [
+        {
+          "id": "p2-50-p3-01",
+          "text": "Do people often change their plans?",
+          "source_page": 39
+        },
+        {
+          "id": "p2-50-p3-02",
+          "text": "Would you tell others if you change your plan?",
+          "source_page": 39
+        },
+        {
+          "id": "p2-50-p3-03",
+          "text": "Why do you think parents still make plans for their children nowadays?",
+          "source_page": 39
+        },
+        {
+          "id": "p2-50-p3-04",
+          "text": "How does technology help people make plans?",
+          "source_page": 39
+        },
+        {
+          "id": "p2-50-p3-05",
+          "text": "What kind of plans do people often make?",
+          "source_page": 39
+        },
+        {
+          "id": "p2-50-p3-06",
+          "text": "Do you think people like the process of making plans more, or the moment of carrying them out?",
+          "source_page": 39
+        }
+      ]
+    },
+    {
+      "id": "p2-51",
+      "title": "做过的重要决定",
+      "status": "保留题",
+      "category": "事件/经历类",
+      "source_page": 39,
+      "prompt": "Describe an important decision that you made",
+      "cue_points": [
+        "What the decision was",
+        "How you made your decision",
+        "What the results of the decision were",
+        "And explain why it was important"
+      ],
+      "part3": [
+        {
+          "id": "p2-51-p3-01",
+          "text": "Do you think children sometimes have to make important decisions?",
+          "source_page": 39
+        },
+        {
+          "id": "p2-51-p3-02",
+          "text": "What important decisions do teenagers need to make after graduation?",
+          "source_page": 39
+        },
+        {
+          "id": "p2-51-p3-03",
+          "text": "Who can children turn to for help when making a decision?",
+          "source_page": 39
+        },
+        {
+          "id": "p2-51-p3-04",
+          "text": "Do you think advertisements can influence our decisions when shopping?",
+          "source_page": 39
+        },
+        {
+          "id": "p2-51-p3-05",
+          "text": "Do you think the influence of advertising is good?",
+          "source_page": 39
+        },
+        {
+          "id": "p2-51-p3-06",
+          "text": "How do people usually make important decisions?",
+          "source_page": 39
+        }
+      ]
+    },
+    {
+      "id": "p2-52",
+      "title": "长时间堵车经历",
+      "status": "保留题",
+      "category": "事件/经历类",
+      "source_page": 40,
+      "prompt": "Describe a time when you were stuck in a traffic jam for a very long time",
+      "cue_points": [
+        "When it happened",
+        "Where you were stuck",
+        "What you did while waiting",
+        "And explain how you felt in the traffic jam"
+      ],
+      "part3": [
+        {
+          "id": "p2-52-p3-01",
+          "text": "How can we solve the traffic jam problem?",
+          "source_page": 40
+        },
+        {
+          "id": "p2-52-p3-02",
+          "text": "Do you think developing public transport can solve traffic jam problems?",
+          "source_page": 40
+        },
+        {
+          "id": "p2-52-p3-03",
+          "text": "Do you think the highways will help reduce traffic jams?",
+          "source_page": 40
+        },
+        {
+          "id": "p2-52-p3-04",
+          "text": "What are good ways to manage traffic?",
+          "source_page": 40
+        },
+        {
+          "id": "p2-52-p3-05",
+          "text": "Do you like to use public transport?",
+          "source_page": 40
+        },
+        {
+          "id": "p2-52-p3-06",
+          "text": "Would you rather be in a car or a bus in a traffic jam?",
+          "source_page": 40
+        }
+      ]
+    },
+    {
+      "id": "p2-53",
+      "title": "花钱很少的特别外出日",
+      "status": "保留题",
+      "category": "事件/经历类",
+      "source_page": 40,
+      "prompt": "Describe a special day out that cost you little money/didn't cost you much",
+      "cue_points": [
+        "When the day was",
+        "Where you went",
+        "How much you spent",
+        "And explain how you feel about the day"
+      ],
+      "part3": [
+        {
+          "id": "p2-53-p3-01",
+          "text": "Do people like to spend their leisure time out in your country?",
+          "source_page": 40
+        },
+        {
+          "id": "p2-53-p3-02",
+          "text": "How do people spend their leisure time in your country?",
+          "source_page": 40
+        },
+        {
+          "id": "p2-53-p3-03",
+          "text": "How does technology affect the way people spend their leisure time?",
+          "source_page": 40
+        },
+        {
+          "id": "p2-53-p3-04",
+          "text": "Do you think only old people have time for leisure?",
+          "source_page": 40
+        },
+        {
+          "id": "p2-53-p3-05",
+          "text": "Why do people like to have days off?",
+          "source_page": 40
+        },
+        {
+          "id": "p2-53-p3-06",
+          "text": "Going out to have holidays is tiring. Why do people still want to do it?",
+          "source_page": 40
+        }
+      ]
+    },
+    {
+      "id": "p2-54",
+      "title": "成功组织快乐活动",
+      "status": "保留题",
+      "category": "事件/经历类",
+      "source_page": 41,
+      "prompt": "Describe a time when you organized a happy event successfully",
+      "cue_points": [
+        "What the event was",
+        "How you prepared for it",
+        "Who helped you to organize it",
+        "And explain why you think it was a successful event"
+      ],
+      "part3": [
+        {
+          "id": "p2-54-p3-01",
+          "text": "How can parents help children to be organized?",
+          "source_page": 41
+        },
+        {
+          "id": "p2-54-p3-02",
+          "text": "On what occasions do people need to be organized?",
+          "source_page": 41
+        },
+        {
+          "id": "p2-54-p3-03",
+          "text": "Does everything need to be well prepared?",
+          "source_page": 41
+        },
+        {
+          "id": "p2-54-p3-04",
+          "text": "Do people need others' help when organizing things?",
+          "source_page": 41
+        },
+        {
+          "id": "p2-54-p3-05",
+          "text": "How would you feel when you were not well prepared for something?",
+          "source_page": 41
+        },
+        {
+          "id": "p2-54-p3-06",
+          "text": "Do you prefer to prepare and organize an activity or just take part in an activity?",
+          "source_page": 41
+        }
+      ]
+    },
+    {
+      "id": "p2-55",
+      "title": "为学另一门语言做的事",
+      "status": "保留题",
+      "category": "事件/经历类",
+      "source_page": 41,
+      "prompt": "Describe a thing you did to learn another language",
+      "cue_points": [
+        "What language you learned",
+        "What you did",
+        "How it helped you learn the language",
+        "And how you felt about it"
+      ],
+      "part3": [
+        {
+          "id": "p2-55-p3-01",
+          "text": "What difficulties do people face when learning a language?",
+          "source_page": 41
+        },
+        {
+          "id": "p2-55-p3-02",
+          "text": "Do you think language learning is important? Why?",
+          "source_page": 41
+        },
+        {
+          "id": "p2-55-p3-03",
+          "text": "Which is better, to study a language alone or to study it in a group? Why?",
+          "source_page": 41
+        },
+        {
+          "id": "p2-55-p3-04",
+          "text": "What's the best way to learn a language?",
+          "source_page": 41
+        },
+        {
+          "id": "p2-55-p3-05",
+          "text": "What are the advantages and disadvantages of learning a language?",
+          "source_page": 41
+        },
+        {
+          "id": "p2-55-p3-06",
+          "text": "Some people think that technology has made it unnecessary to learn languages. What do you think?",
+          "source_page": 41
+        }
+      ]
+    },
+    {
+      "id": "p2-56",
+      "title": "早起经历",
+      "status": "保留题",
+      "category": "事件/经历类",
+      "source_page": 42,
+      "prompt": "Describe a time when you got up early",
+      "cue_points": [
+        "When it was",
+        "What you did",
+        "Why you got up early",
+        "And how you felt about it"
+      ],
+      "part3": [
+        {
+          "id": "p2-56-p3-01",
+          "text": "Do you know anyone who likes to get up early?",
+          "source_page": 42
+        },
+        {
+          "id": "p2-56-p3-02",
+          "text": "Why do people get up early?",
+          "source_page": 42
+        },
+        {
+          "id": "p2-56-p3-03",
+          "text": "What kinds of occasions need people to arrive early?",
+          "source_page": 42
+        },
+        {
+          "id": "p2-56-p3-04",
+          "text": "Why do some people like to stay up late?",
+          "source_page": 42
+        },
+        {
+          "id": "p2-56-p3-05",
+          "text": "Is it good to arrive early in any situation?",
+          "source_page": 42
+        },
+        {
+          "id": "p2-56-p3-06",
+          "text": "What kind of people like getting up early?",
+          "source_page": 42
+        }
+      ]
+    },
+    {
+      "id": "p2-57",
+      "title": "使用电子设备出故障的经历",
+      "status": "待确认",
+      "category": "事件/经历类",
+      "source_page": 42,
+      "prompt": "Describe a time when you had a problem with using an electronic device",
+      "cue_points": [
+        "When it happened",
+        "Where it happened",
+        "What the problem was",
+        "And explain how you solved the problem at last"
+      ],
+      "part3": [
+        {
+          "id": "p2-57-p3-01",
+          "text": "Why are people keen on buying new electronic devices?",
+          "source_page": 42
+        },
+        {
+          "id": "p2-57-p3-02",
+          "text": "What impact do electronic devices have on people?",
+          "source_page": 42
+        },
+        {
+          "id": "p2-57-p3-03",
+          "text": "What kinds of technology products do people use at home?",
+          "source_page": 42
+        },
+        {
+          "id": "p2-57-p3-04",
+          "text": "What are the advantages and disadvantages of students using technology products?",
+          "source_page": 42
+        },
+        {
+          "id": "p2-57-p3-05",
+          "text": "Do you think young children today are over-reliant on technology products?",
+          "source_page": 42
+        },
+        {
+          "id": "p2-57-p3-06",
+          "text": "Should parents limit their children's screen time?",
+          "source_page": 42
+        },
+        {
+          "id": "p2-57-p3-07",
+          "text": "Why do many young people spend so much time looking at screens?",
+          "source_page": 42
+        }
+      ]
+    },
+    {
+      "id": "p2-58",
+      "title": "等待特别事情发生",
+      "status": "待确认",
+      "category": "事件/经历类",
+      "source_page": 43,
+      "prompt": "Describe a time when you had to wait for something special to happen",
+      "cue_points": [
+        "What this special thing was",
+        "Why you had to wait for it",
+        "What you did while you were waiting",
+        "And explain how you felt about waiting for this special thing to happen"
+      ],
+      "part3": [
+        {
+          "id": "p2-58-p3-01",
+          "text": "On what occasions do people usually need to wait?",
+          "source_page": 43
+        },
+        {
+          "id": "p2-58-p3-02",
+          "text": "Why do many people really not like waiting?",
+          "source_page": 43
+        },
+        {
+          "id": "p2-58-p3-03",
+          "text": "Who behaves better when waiting, children or adults?",
+          "source_page": 43
+        },
+        {
+          "id": "p2-58-p3-04",
+          "text": "Compared to the past, are people less patient now, why?",
+          "source_page": 43
+        },
+        {
+          "id": "p2-58-p3-05",
+          "text": "Is it always a good thing to be a patient person?",
+          "source_page": 43
+        },
+        {
+          "id": "p2-58-p3-06",
+          "text": "Can people train themselves to be patient?",
+          "source_page": 43
+        }
+      ]
+    },
+    {
+      "id": "p2-59",
+      "title": "帮助他人解决问题",
+      "status": "待确认",
+      "category": "事件/经历类",
+      "source_page": 43,
+      "prompt": "Describe a time you helped someone solve a problem",
+      "cue_points": [
+        "When it was",
+        "Who you helped",
+        "What problem you solved",
+        "And explain how you felt about this experience"
+      ],
+      "part3": [
+        {
+          "id": "p2-59-p3-01",
+          "text": "Should people solve their own problems before helping others?",
+          "source_page": 43
+        },
+        {
+          "id": "p2-59-p3-02",
+          "text": "What kinds of skills are needed when people want to help others?",
+          "source_page": 43
+        },
+        {
+          "id": "p2-59-p3-03",
+          "text": "Is it enough for children to learn about helping others only from their parents?",
+          "source_page": 43
+        },
+        {
+          "id": "p2-59-p3-04",
+          "text": "Is it important for parents to teach their children to help others?",
+          "source_page": 43
+        },
+        {
+          "id": "p2-59-p3-05",
+          "text": "When do people usually ask others for help?",
+          "source_page": 43
+        }
+      ]
+    },
+    {
+      "id": "p2-60",
+      "title": "节约大量时间的方法/改变",
+      "status": "新题",
+      "category": "事物类",
+      "source_page": 44,
+      "prompt": "Describe a way/change that helps you save a lot of time",
+      "cue_points": [
+        "What it is",
+        "How you implement it",
+        "How difficult it is",
+        "And explain how you feel about the way/change"
+      ],
+      "part3": [
+        {
+          "id": "p2-60-p3-01",
+          "text": "Is it necessary for children to learn time management?",
+          "source_page": 44
+        },
+        {
+          "id": "p2-60-p3-02",
+          "text": "What can schools do to help students learn time management?",
+          "source_page": 44
+        },
+        {
+          "id": "p2-60-p3-03",
+          "text": "What can people do to save time?",
+          "source_page": 44
+        },
+        {
+          "id": "p2-60-p3-04",
+          "text": "Does technology help people save time? How and why?",
+          "source_page": 44
+        },
+        {
+          "id": "p2-60-p3-05",
+          "text": "Do you think parents should be responsible for teaching children to save time?",
+          "source_page": 44
+        },
+        {
+          "id": "p2-60-p3-06",
+          "text": "Do people who can manage time well become successful more easily?",
+          "source_page": 44
+        }
+      ]
+    },
+    {
+      "id": "p2-61",
+      "title": "想送给朋友的礼物",
+      "status": "新题",
+      "category": "事物类",
+      "source_page": 44,
+      "prompt": "Describe a gift you would like to buy for your friend",
+      "cue_points": [
+        "How you knew your friend",
+        "How long you have known him/her",
+        "How you would choose a gift for him/her",
+        "And explain why you would choose that gift for him/her"
+      ],
+      "part3": [
+        {
+          "id": "p2-61-p3-01",
+          "text": "When do people normally send gifts to others?",
+          "source_page": 44
+        },
+        {
+          "id": "p2-61-p3-02",
+          "text": "Is it hard to choose a gift?",
+          "source_page": 44
+        },
+        {
+          "id": "p2-61-p3-03",
+          "text": "Will people feel happy when receiving an expensive gift?",
+          "source_page": 44
+        },
+        {
+          "id": "p2-61-p3-04",
+          "text": "Which do people give on traditional festivals, red envelopes or other kinds of gifts?",
+          "source_page": 44
+        },
+        {
+          "id": "p2-61-p3-05",
+          "text": "What do people usually consider when buying gifts?",
+          "source_page": 44
+        },
+        {
+          "id": "p2-61-p3-06",
+          "text": "Are there any unlucky things that people should not buy as gifts in your country?",
+          "source_page": 44
+        }
+      ]
+    },
+    {
+      "id": "p2-62",
+      "title": "读起来开心的书",
+      "status": "新题",
+      "category": "事物类",
+      "source_page": 45,
+      "prompt": "Describe a book you read that made you happy",
+      "cue_points": [
+        "What kind of book it was",
+        "What it was about",
+        "Why you read it",
+        "And explain why it made you happy"
+      ],
+      "part3": [
+        {
+          "id": "p2-62-p3-01",
+          "text": "What kinds of books are popular in China?",
+          "source_page": 45
+        },
+        {
+          "id": "p2-62-p3-02",
+          "text": "Do you think people should read the original book before watching the movie?",
+          "source_page": 45
+        },
+        {
+          "id": "p2-62-p3-03",
+          "text": "Are success books useful to everyone?",
+          "source_page": 45
+        }
+      ]
+    },
+    {
+      "id": "p2-63",
+      "title": "印象深刻的课程",
+      "status": "新题",
+      "category": "事物类",
+      "source_page": 45,
+      "prompt": "Describe a course that impressed you a lot",
+      "cue_points": [
+        "What the course was about",
+        "Where you took the course",
+        "What you did during the course",
+        "And explain why it impressed you a lot"
+      ],
+      "part3": [
+        {
+          "id": "p2-63-p3-01",
+          "text": "What do people need to remember in their daily lives?",
+          "source_page": 45
+        },
+        {
+          "id": "p2-63-p3-02",
+          "text": "What can we learn from history?",
+          "source_page": 45
+        },
+        {
+          "id": "p2-63-p3-03",
+          "text": "Why do some people have a better memory than others?",
+          "source_page": 45
+        },
+        {
+          "id": "p2-63-p3-04",
+          "text": "Do people like things of memorial significance?",
+          "source_page": 45
+        },
+        {
+          "id": "p2-63-p3-05",
+          "text": "Which can help people remember things better, words or photos?",
+          "source_page": 45
+        },
+        {
+          "id": "p2-63-p3-06",
+          "text": "Can technology help people remember things better? How?",
+          "source_page": 45
+        }
+      ]
+    },
+    {
+      "id": "p2-64",
+      "title": "不喜欢的电影",
+      "status": "新题",
+      "category": "事物类",
+      "source_page": 45,
+      "prompt": "Describe a movie/film you don’t like",
+      "cue_points": [
+        "When you watched it",
+        "Where you watched it",
+        "What it was about",
+        "And explain why you don’t like it"
+      ],
+      "part3": [
+        {
+          "id": "p2-64-p3-01",
+          "text": "What kinds of movies are the most popular in China?",
+          "source_page": 46
+        },
+        {
+          "id": "p2-64-p3-02",
+          "text": "What are the differences between watching movies at home and in a cinema?",
+          "source_page": 46
+        },
+        {
+          "id": "p2-64-p3-03",
+          "text": "Are movies more likely to help people become more creative than books?",
+          "source_page": 46
+        },
+        {
+          "id": "p2-64-p3-04",
+          "text": "Can movies help people better understand the cultural background of a country?",
+          "source_page": 46
+        },
+        {
+          "id": "p2-64-p3-05",
+          "text": "Should documentary films be completely truthful?",
+          "source_page": 46
+        },
+        {
+          "id": "p2-64-p3-06",
+          "text": "Do people’s movie preferences change as they get older?",
+          "source_page": 46
+        }
+      ]
+    },
+    {
+      "id": "p2-65",
+      "title": "小时候学到的新技能",
+      "status": "新题",
+      "category": "事物类",
+      "source_page": 46,
+      "prompt": "Describe a new skill you learned when you were a child",
+      "cue_points": [
+        "What the skill was",
+        "Who taught you this skill",
+        "How you learned it",
+        "And explain how you felt about learning the skill"
+      ],
+      "part3": [
+        {
+          "id": "p2-65-p3-01",
+          "text": "What skills should children learn before they go to school?",
+          "source_page": 46
+        },
+        {
+          "id": "p2-65-p3-02",
+          "text": "What are the differences between learning in a group and learning by yourself?",
+          "source_page": 46
+        },
+        {
+          "id": "p2-65-p3-03",
+          "text": "What are the differences between the way adults learn and the way children learn?",
+          "source_page": 46
+        },
+        {
+          "id": "p2-65-p3-04",
+          "text": "Do you think it is easier for children to learn new skills than for adults?",
+          "source_page": 46
+        },
+        {
+          "id": "p2-65-p3-05",
+          "text": "Can a child learn skills from another child?",
+          "source_page": 46
+        },
+        {
+          "id": "p2-65-p3-06",
+          "text": "Is it important for everyone to have a specialized skill?",
+          "source_page": 46
+        }
+      ]
+    },
+    {
+      "id": "p2-66",
+      "title": "攒钱买特别物品",
+      "status": "新题",
+      "category": "事物类",
+      "source_page": 46,
+      "prompt": "Describe a time when you saved money to buy something special",
+      "cue_points": [
+        "What the special thing was",
+        "Why you wanted to buy it",
+        "How you saved money for it",
+        "And explain how you felt after buying it"
+      ],
+      "part3": [
+        {
+          "id": "p2-66-p3-01",
+          "text": "Should schools teach children how to manage money from a young age?",
+          "source_page": 47
+        },
+        {
+          "id": "p2-66-p3-02",
+          "text": "Should parents teach their children to spend money freely or to save money?",
+          "source_page": 47
+        },
+        {
+          "id": "p2-66-p3-03",
+          "text": "Do you think it is easier to teach teenagers how to manage money when they are around 16 or 17 years old?",
+          "source_page": 47
+        },
+        {
+          "id": "p2-66-p3-04",
+          "text": "Is it easier to spend money or save money?",
+          "source_page": 47
+        },
+        {
+          "id": "p2-66-p3-05",
+          "text": "What kind of things do people usually save money for?",
+          "source_page": 47
+        },
+        {
+          "id": "p2-66-p3-06",
+          "text": "Should people spend time on charity, or just money?",
+          "source_page": 47
+        }
+      ]
+    },
+    {
+      "id": "p2-67",
+      "title": "环境保护法律",
+      "status": "保留题",
+      "category": "事物类",
+      "source_page": 47,
+      "prompt": "Describe a law on environmental protection",
+      "cue_points": [
+        "What it is",
+        "How you first learned about it",
+        "Who benefits from it",
+        "And explain how you feel about this law"
+      ],
+      "part3": [
+        {
+          "id": "p2-67-p3-01",
+          "text": "What kinds of rules do schools in China have?",
+          "source_page": 47
+        },
+        {
+          "id": "p2-67-p3-02",
+          "text": "Do you think school rules are important?",
+          "source_page": 47
+        },
+        {
+          "id": "p2-67-p3-03",
+          "text": "Are children unhappy with the school rules?",
+          "source_page": 47
+        },
+        {
+          "id": "p2-67-p3-04",
+          "text": "How can parents and teachers help children understand and follow rules?",
+          "source_page": 47
+        },
+        {
+          "id": "p2-67-p3-05",
+          "text": "What are the rules people should obey at work?",
+          "source_page": 47
+        },
+        {
+          "id": "p2-67-p3-06",
+          "text": "What is the purpose of punishment?",
+          "source_page": 47
+        }
+      ]
+    },
+    {
+      "id": "p2-68",
+      "title": "想实现的长期目标/抱负",
+      "status": "保留题",
+      "category": "事物类",
+      "source_page": 47,
+      "prompt": "Describe a long-term goal/ambition you would like to achieve",
+      "cue_points": [
+        "How long you have had this goal/ambition",
+        "What it is",
+        "How you will achieve it",
+        "And explain why you set it"
+      ],
+      "part3": [
+        {
+          "id": "p2-68-p3-01",
+          "text": "Why should children have ambitions?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-68-p3-02",
+          "text": "What do you think of people going after high positions?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-68-p3-03",
+          "text": "Why are some young people keen on being fans of superstars?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-68-p3-04",
+          "text": "Is it good for a person to be ambitious?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-68-p3-05",
+          "text": "Do you think it is necessary to be ambitious when working in a team in a company?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-68-p3-06",
+          "text": "Should parents support their children in pursuing their ambitions?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-68-p3-07",
+          "text": "What kinds of ambitions do people have?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-68-p3-08",
+          "text": "Why should parents encourage children to have ambitions?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-68-p3-09",
+          "text": "Should parents interfere with their children's ambitions?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-68-p3-10",
+          "text": "Is there any difference between children's ambitions and those of grown-ups?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-68-p3-11",
+          "text": "What goals do young people usually have?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-68-p3-12",
+          "text": "Why are young people ambitious for higher positions?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-68-p3-13",
+          "text": "What should people do to achieve their goals?",
+          "source_page": 48
+        }
+      ]
+    },
+    {
+      "id": "p2-69",
+      "title": "包含动物的故事/书",
+      "status": "保留题",
+      "category": "事物类",
+      "source_page": 48,
+      "prompt": "Describe a story/book with animals in it",
+      "cue_points": [
+        "What animals are in it",
+        "What the story/book is about",
+        "Why you read the story/book",
+        "And explain what you think of this story/book"
+      ],
+      "part3": [
+        {
+          "id": "p2-69-p3-01",
+          "text": "Should schools teach children about animals?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-69-p3-02",
+          "text": "Some people think pets should not be kept in cities. What do you think?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-69-p3-03",
+          "text": "Many people regard pets as members of their family. What do you think?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-69-p3-04",
+          "text": "Do many people keep pets in your country?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-69-p3-05",
+          "text": "What are the advantages of keeping a pet?",
+          "source_page": 48
+        },
+        {
+          "id": "p2-69-p3-06",
+          "text": "Why do people always tell children stories with animals?",
+          "source_page": 48
+        }
+      ]
+    },
+    {
+      "id": "p2-70",
+      "title": "名人出演的广告",
+      "status": "保留题",
+      "category": "事物类",
+      "source_page": 48,
+      "prompt": "Describe an advertisement with a famous person in it",
+      "cue_points": [
+        "Who the person is",
+        "Where you can see it",
+        "What the advertisement is about",
+        "And explain how you feel about the advertisement"
+      ],
+      "part3": [
+        {
+          "id": "p2-70-p3-01",
+          "text": "What are the advantages and disadvantages of advertisements?",
+          "source_page": 49
+        },
+        {
+          "id": "p2-70-p3-02",
+          "text": "Why are many advertisements endorsed by celebrities? How useful are they?",
+          "source_page": 49
+        },
+        {
+          "id": "p2-70-p3-03",
+          "text": "What is the most important factor in an advertisement?",
+          "source_page": 49
+        },
+        {
+          "id": "p2-70-p3-04",
+          "text": "Why are some advertisements boring?",
+          "source_page": 49
+        },
+        {
+          "id": "p2-70-p3-05",
+          "text": "Is advertising important for a company? Why?",
+          "source_page": 49
+        },
+        {
+          "id": "p2-70-p3-06",
+          "text": "Which is more effective, online advertising or offline advertising?",
+          "source_page": 49
+        }
+      ]
+    },
+    {
+      "id": "p2-71",
+      "title": "特殊场合吃的食物",
+      "status": "保留题",
+      "category": "事物类",
+      "source_page": 49,
+      "prompt": "Describe a food that people eat on special occasions/events",
+      "cue_points": [
+        "What it is",
+        "What the special event/occasion is",
+        "How it is cooked/made",
+        "And explain why people eat it on that special occasion/event"
+      ],
+      "part3": [
+        {
+          "id": "p2-71-p3-01",
+          "text": "Why are there special foods on special occasions or events?",
+          "source_page": 49
+        },
+        {
+          "id": "p2-71-p3-02",
+          "text": "What are the differences between everyday food and festival food?",
+          "source_page": 49
+        },
+        {
+          "id": "p2-71-p3-03",
+          "text": "Are there any differences between the food people eat today and the food people ate in the past?",
+          "source_page": 49
+        },
+        {
+          "id": "p2-71-p3-04",
+          "text": "Do people today prefer eating at home or in a restaurant?",
+          "source_page": 49
+        },
+        {
+          "id": "p2-71-p3-05",
+          "text": "What is special about the way this food is made?",
+          "source_page": 49
+        },
+        {
+          "id": "p2-71-p3-06",
+          "text": "What kinds of food are popular in your country?",
+          "source_page": 49
+        },
+        {
+          "id": "p2-71-p3-07",
+          "text": "Do people in your country like eating foreign food?",
+          "source_page": 49
+        },
+        {
+          "id": "p2-71-p3-08",
+          "text": "How have people's eating habits changed compared to the past?",
+          "source_page": 49
+        }
+      ]
+    },
+    {
+      "id": "p2-72",
+      "title": "有趣的视频",
+      "status": "保留题",
+      "category": "事物类",
+      "source_page": 50,
+      "prompt": "Describe an interesting video",
+      "cue_points": [
+        "When and where you watched it",
+        "What it is about",
+        "Why you watched it",
+        "And explain how you feel about it"
+      ],
+      "part3": [
+        {
+          "id": "p2-72-p3-01",
+          "text": "What kind of videos do people in your country like to watch?",
+          "source_page": 50
+        },
+        {
+          "id": "p2-72-p3-02",
+          "text": "Which is more helpful, watching videos or reading books?",
+          "source_page": 50
+        },
+        {
+          "id": "p2-72-p3-03",
+          "text": "What skills can people learn from watching videos?",
+          "source_page": 50
+        },
+        {
+          "id": "p2-72-p3-04",
+          "text": "Are there any differences between the videos that young people and old people like to watch?",
+          "source_page": 50
+        },
+        {
+          "id": "p2-72-p3-05",
+          "text": "Are there any differences between the videos that young men and young women like to watch?",
+          "source_page": 50
+        },
+        {
+          "id": "p2-72-p3-06",
+          "text": "What makes a video go viral online?",
+          "source_page": 50
+        }
+      ]
+    },
+    {
+      "id": "p2-73",
+      "title": "想在国内推行的新法律",
+      "status": "保留题",
+      "category": "事物类",
+      "source_page": 50,
+      "prompt": "Describe a new law you would like to introduce in your country",
+      "cue_points": [
+        "What law it is",
+        "What changes this law brings",
+        "Whether this new law will be popular",
+        "How you came up with the new law",
+        "And explain how you feel about this new law"
+      ],
+      "part3": [
+        {
+          "id": "p2-73-p3-01",
+          "text": "What rules should students follow at school?",
+          "source_page": 50
+        },
+        {
+          "id": "p2-73-p3-02",
+          "text": "Do people in your country usually obey the law?",
+          "source_page": 50
+        },
+        {
+          "id": "p2-73-p3-03",
+          "text": "What kinds of behavior are considered as good behavior?",
+          "source_page": 50
+        },
+        {
+          "id": "p2-73-p3-04",
+          "text": "Do you think children can learn about the law outside of school?",
+          "source_page": 50
+        },
+        {
+          "id": "p2-73-p3-05",
+          "text": "What are the benefits for people to obey rules?",
+          "source_page": 50
+        },
+        {
+          "id": "p2-73-p3-06",
+          "text": "How can parents teach children to obey rules?",
+          "source_page": 50
+        }
+      ]
+    },
+    {
+      "id": "p2-74",
+      "title": "收到的特别蛋糕",
+      "status": "保留题",
+      "category": "事物类",
+      "source_page": 51,
+      "prompt": "Describe a special cake you received from others",
+      "cue_points": [
+        "When it happened",
+        "Where it happened",
+        "Who you got the cake from",
+        "And explain why it's a special cake"
+      ],
+      "part3": [
+        {
+          "id": "p2-74-p3-01",
+          "text": "What are the differences between special food in your country and other countries?",
+          "source_page": 51
+        },
+        {
+          "id": "p2-74-p3-02",
+          "text": "Is there any food in your country that is eaten at special times or on special occasions?",
+          "source_page": 51
+        },
+        {
+          "id": "p2-74-p3-03",
+          "text": "Why are some people willing to spend a lot of money on meals on special days?",
+          "source_page": 51
+        },
+        {
+          "id": "p2-74-p3-04",
+          "text": "Do you think it's good to communicate when eating with your family?",
+          "source_page": 51
+        },
+        {
+          "id": "p2-74-p3-05",
+          "text": "In your country, do people nowadays cook at home as frequently as people did in the past?",
+          "source_page": 51
+        },
+        {
+          "id": "p2-74-p3-06",
+          "text": "What do you think of people using their mobile phones during a meal?",
+          "source_page": 51
+        }
+      ]
+    },
+    {
+      "id": "p2-75",
+      "title": "人们关注的本地新闻",
+      "status": "保留题",
+      "category": "事物类",
+      "source_page": 51,
+      "prompt": "Describe a piece of local news that people are interested in",
+      "cue_points": [
+        "What it was about",
+        "Where you saw/heard it",
+        "Who was involved",
+        "And explain why people were interested in it"
+      ],
+      "part3": [
+        {
+          "id": "p2-75-p3-01",
+          "text": "Do people read the newspaper where you live?",
+          "source_page": 51
+        },
+        {
+          "id": "p2-75-p3-02",
+          "text": "Do people prefer local or international news?",
+          "source_page": 51
+        },
+        {
+          "id": "p2-75-p3-03",
+          "text": "Do you think it's important to have a national identity?",
+          "source_page": 51
+        },
+        {
+          "id": "p2-75-p3-04",
+          "text": "How can people develop their national identity?",
+          "source_page": 51
+        },
+        {
+          "id": "p2-75-p3-05",
+          "text": "Are there a lot of people talking about local news?",
+          "source_page": 51
+        },
+        {
+          "id": "p2-75-p3-06",
+          "text": "Do young people or the elderly care more about local news?",
+          "source_page": 51
+        },
+        {
+          "id": "p2-75-p3-07",
+          "text": "Do people in your country prefer following local news or national news?",
+          "source_page": 51
+        },
+        {
+          "id": "p2-75-p3-08",
+          "text": "Why do some people want to be very involved in their community?",
+          "source_page": 51
+        },
+        {
+          "id": "p2-75-p3-09",
+          "text": "Do you think local communities were stronger in the past than they are today?",
+          "source_page": 51
+        }
+      ]
+    },
+    {
+      "id": "p2-76",
+      "title": "希望国家出台的环保法律",
+      "status": "保留题",
+      "category": "事物类",
+      "source_page": 52,
+      "prompt": "Describe an environmental law you would like your country to introduce",
+      "cue_points": [
+        "What law it should be",
+        "Why people should follow the law",
+        "Whether the law will be popular",
+        "And explain how you feel about this law"
+      ],
+      "part3": [
+        {
+          "id": "p2-76-p3-01",
+          "text": "How does technology affect the law?",
+          "source_page": 52
+        },
+        {
+          "id": "p2-76-p3-02",
+          "text": "What kinds of rules do schools in China have?",
+          "source_page": 52
+        },
+        {
+          "id": "p2-76-p3-03",
+          "text": "Will there be a law that is universally accepted?",
+          "source_page": 52
+        },
+        {
+          "id": "p2-76-p3-04",
+          "text": "What environmental laws does your country already have?",
+          "source_page": 52
+        }
+      ]
+    },
+    {
+      "id": "p2-77",
+      "title": "读到的一本令人兴奋的书",
+      "status": "待确认",
+      "category": "事物类",
+      "source_page": 52,
+      "prompt": "Describe an exciting book that you enjoyed reading",
+      "cue_points": [
+        "What kind of book it was",
+        "Why you decided to read it",
+        "What the book was about",
+        "Why you found it exciting"
+      ],
+      "part3": [
+        {
+          "id": "p2-77-p3-01",
+          "text": "What kinds of books do people in your country enjoy reading?",
+          "source_page": 52
+        },
+        {
+          "id": "p2-77-p3-02",
+          "text": "What kinds of books do young and older people enjoy?",
+          "source_page": 52
+        },
+        {
+          "id": "p2-77-p3-03",
+          "text": "Do boys and girls tend to enjoy different kinds of books?",
+          "source_page": 52
+        },
+        {
+          "id": "p2-77-p3-04",
+          "text": "Do you think it is important to read a book before watching its film adaptation?",
+          "source_page": 52
+        },
+        {
+          "id": "p2-77-p3-05",
+          "text": "Why are films based on books sometimes disappointing?",
+          "source_page": 52
+        },
+        {
+          "id": "p2-77-p3-06",
+          "text": "Can films based on novels encourage people to read more?",
+          "source_page": 52
+        }
+      ]
+    }
+  ]
+}

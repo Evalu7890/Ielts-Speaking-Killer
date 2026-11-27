@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff7f2"><title>Ielts Speak Killer.</title>
+  <script src="./boot.js"></script>
+  <link id="app-styles" rel="stylesheet" href="./styles.css"><script id="app-entry" type="module" src="./entry.js"></script>
+</head>
+<body data-view="auth">
+  <aside id="startup-error" class="startup-error" role="alert" hidden><strong>页面没有完整加载</strong><p>请通过项目里的「启动网站.cmd」打开网站，或返回 <a href="http://localhost:8765/">本地网站首页</a>。如果已经正常启动服务，请点击重新加载。</p><button type="button" id="reload-page">重新加载页面</button></aside>
+  <section id="auth-view" class="auth-page" aria-label="登录与注册">
+    <div class="auth-brand"><h1>Ielts Speak Killer.</h1><p>雅思口语 AI 陪练</p><img src="./assets/speaking-doodle-pink.png" alt="手绘麦克风、耳机与笔记本"><div class="auth-parts"><span class="badge">Part 1</span><span class="badge">Part 2</span><span class="badge">Part 3</span></div></div>
+    <section class="auth-card"><div class="auth-tabs" role="tablist" aria-label="选择登录或注册"><button id="auth-login-tab" class="secondary selected" role="tab" aria-selected="true">登录</button><button id="auth-register-tab" class="secondary" role="tab" aria-selected="false">注册</button></div>
+      <form id="auth-form"><label for="auth-username">用户名</label><input id="auth-username" name="username" autocomplete="username" placeholder="输入用户名" minlength="2" maxlength="40" required>
+        <label for="auth-password">密码</label><input id="auth-password" name="password" type="password" autocomplete="current-password" placeholder="输入密码" maxlength="128" required>
+        <div id="auth-confirm-row" hidden><label for="auth-confirm">确认密码</label><input id="auth-confirm" name="confirmation" type="password" autocomplete="new-password" placeholder="再输入一次密码" maxlength="128"></div>
+        <p id="auth-status" role="alert" aria-live="polite"></p><button class="primary" type="submit" id="auth-submit" disabled>登录</button>
+      </form>
+    </section>
+  </section>
+  <div id="workspace-shell" hidden>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="Ielts Speak Killer. 首页"><span class="brand-mark">s<span>•</span></span><span>Ielts<small>Speak Killer.</small></span></a>
+    <button class="nav-item active" id="practice-nav"><span>◉</span>口语练习<span class="nav-arrow">↗</span></button>
+    <button class="nav-item" id="mock-nav" aria-label="模拟实战"><span>◷</span>模拟实战</button>
+    <button class="nav-item" id="history-nav"><span>▤</span>练习记录</button>
+    <button class="nav-item" id="bank-nav" aria-label="本季题库 · 2026 年 9–12 月"><span>▦</span><span class="bank-nav-copy"><span>本季题库</span><small>— 按话题练习</small></span><small class="bank-season">9–12 月</small></button>
+    <button class="nav-item settings-nav" id="settings-nav"><span>⚙</span>模型设置</button>
+    <div class="account-menu"><strong id="account-name"></strong><button class="text-button" id="import-local-history" hidden>导入本机旧记录</button><button class="text-button" id="account-logout" aria-label="退出登录" title="退出登录">退出登录</button></div>
+  </aside>
+  <main>
+    <div id="storage-status" class="status-message error" role="status" hidden></div>
+    <section id="practice-heading" class="hero page-heading" aria-labelledby="page-title">
+      <div class="hero-copy"><h1 id="page-title" class="site-title">Ielts Speak Killer.</h1><div class="season-card"><div class="season-top">本季题库 <span>2026</span></div><strong>9 月 — 12 月</strong><div class="season-stats"><div><b id="p1-count">46</b><small>Part 1 话题</small></div><span></span><div><b id="p2-count">77</b><small>Part 2 题卡</small></div><span></span><div><b id="p3-count">435</b><small>Part 3 问题</small></div></div></div></div>
+      <figure class="hero-art"><img src="./assets/speaking-doodle-pink.png" alt="粉色手绘麦克风、耳机和练习笔记" width="1536" height="1024" fetchpriority="high" decoding="async"></figure>
+    </section>
+    <section id="mock-heading" class="mock-hero page-heading" hidden><h1>模拟实战</h1></section>
+    <section id="history-heading" class="page-heading history-heading" hidden><h1>练习记录</h1></section>
+    <div class="setup-deck" id="setup-deck">
+    <section id="practice-selector" class="practice-selector">
+    <div class="section-head"><div class="practice-heading"><h2>选择练习</h2><span class="practice-random-label badge">点击 Part，开始抽题</span></div></div>
+    <section class="part-grid" aria-label="选择练习部分">
+      <button class="part-card selected" data-part="1" aria-pressed="true"><div class="part-top"><span class="part-icon">01</span><span class="part-time">日常对话</span><span class="selected-tick">✓</span></div><h3>Part 1 <small>熟悉的日常</small></h3><div class="part-bottom"><span>多题 · 手动评分</span><span>↗</span></div></button>
+      <button class="part-card" data-part="2" aria-pressed="false"><div class="part-top"><span class="part-icon">02</span><span class="part-time">2 分钟独立陈述</span><span class="selected-tick">✓</span></div><h3>Part 2 <small>讲好一个故事</small></h3><div class="part-bottom"><span>2 分钟陈述</span><span>↗</span></div></button>
+      <button class="part-card" data-part="3" aria-pressed="false"><div class="part-top"><span class="part-icon">03</span><span class="part-time">深入讨论</span><span class="selected-tick">✓</span></div><h3>Part 3 <small>让观点更深入</small></h3><div class="part-bottom"><span>连续问答</span><span>↗</span></div></button>
+    </section>
+
+</section>
+    <section id="voice-settings" class="voice-settings" aria-labelledby="voice-title">
+      <div class="voice-heading"><div><h2 id="voice-title">考官声音</h2></div><button class="secondary" id="preview-voice" disabled>▶ 试听声音</button></div>
+      <div class="accent-options" role="group" aria-label="选择考官声音"><button class="accent-button voice-card" data-voice-profile="en-GB-male" aria-pressed="false" disabled><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#fff1d1"/><path d="M18 28Q13 12 30 12Q48 9 47 27L37 20L20 27Z" fill="#765243"/><path d="M14 58Q15 43 32 43Q49 43 51 58" fill="#ed8fb1" stroke="#51352e" stroke-width="2"/><ellipse cx="32" cy="30" rx="13" ry="15" fill="#f6d3b8" stroke="#51352e" stroke-width="2"/><path d="M20 24Q22 13 33 15Q43 14 45 24L37 20L24 25" fill="#765243"/><path d="M27 31h.1M38 31h.1" stroke="#51352e" stroke-width="3" stroke-linecap="round"/><path d="M29 38q4 3 8-1" fill="none" stroke="#51352e" stroke-width="1.6" stroke-linecap="round"/></svg><span class="voice-card-copy"><strong>英式 · 男声</strong><span>British / Male</span><small>正在检查声音…</small></span><span class="voice-check" aria-hidden="true">✓</span></button><button class="accent-button voice-card" data-voice-profile="en-GB-female" aria-pressed="false" disabled><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#ffe1ea"/><path d="M17 31Q11 10 31 11Q51 9 49 32L44 44L19 43Z" fill="#765243"/><path d="M14 58Q15 43 32 43Q49 43 51 58" fill="#ed8fb1" stroke="#51352e" stroke-width="2"/><ellipse cx="32" cy="30" rx="13" ry="15" fill="#f6d3b8" stroke="#51352e" stroke-width="2"/><path d="M20 24Q22 13 33 15Q43 14 45 24L37 20L24 25" fill="#765243"/><path d="M27 31h.1M38 31h.1" stroke="#51352e" stroke-width="3" stroke-linecap="round"/><path d="M29 38q4 3 8-1" fill="none" stroke="#51352e" stroke-width="1.6" stroke-linecap="round"/></svg><span class="voice-card-copy"><strong>英式 · 女声</strong><span>British / Female</span><small>正在检查声音…</small></span><span class="voice-check" aria-hidden="true">✓</span></button><button class="accent-button voice-card" data-voice-profile="en-US-male" aria-pressed="false" disabled><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#e8eaff"/><path d="M18 28Q13 12 30 12Q48 9 47 27L37 20L20 27Z" fill="#765243"/><path d="M14 58Q15 43 32 43Q49 43 51 58" fill="#ed8fb1" stroke="#51352e" stroke-width="2"/><ellipse cx="32" cy="30" rx="13" ry="15" fill="#f6d3b8" stroke="#51352e" stroke-width="2"/><path d="M20 24Q22 13 33 15Q43 14 45 24L37 20L24 25" fill="#765243"/><path d="M27 31h.1M38 31h.1" stroke="#51352e" stroke-width="3" stroke-linecap="round"/><path d="M29 38q4 3 8-1" fill="none" stroke="#51352e" stroke-width="1.6" stroke-linecap="round"/></svg><span class="voice-card-copy"><strong>美式 · 男声</strong><span>American / Male</span><small>正在检查声音…</small></span><span class="voice-check" aria-hidden="true">✓</span></button><button class="accent-button voice-card" data-voice-profile="en-US-female" aria-pressed="false" disabled><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="29" fill="#ffeacb"/><path d="M17 31Q11 10 31 11Q51 9 49 32L44 44L19 43Z" fill="#765243"/><path d="M14 58Q15 43 32 43Q49 43 51 58" fill="#ed8fb1" stroke="#51352e" stroke-width="2"/><ellipse cx="32" cy="30" rx="13" ry="15" fill="#f6d3b8" stroke="#51352e" stroke-width="2"/><path d="M20 24Q22 13 33 15Q43 14 45 24L37 20L24 25" fill="#765243"/><path d="M27 31h.1M38 31h.1" stroke="#51352e" stroke-width="3" stroke-linecap="round"/><path d="M29 38q4 3 8-1" fill="none" stroke="#51352e" stroke-width="1.6" stroke-linecap="round"/></svg><span class="voice-card-copy"><strong>美式 · 女声</strong><span>American / Female</span><small>正在检查声音…</small></span><span class="voice-check" aria-hidden="true">✓</span></button></div><div class="voice-bottom"><span id="voice-status" role="status" aria-live="polite"></span></div>
+    </section>
+</div>
+    <div id="practice-view">
+    <div id="status-message" class="status-message" role="status" aria-live="polite"></div>
+    <section id="part3-choice" class="continuation-choice" hidden aria-label="选择是否继续 Part 3"><div><h2>要继续同一话题的 Part 3 吗？</h2><p id="part3-choice-topic"></p></div><div class="choice-actions"><button class="secondary" id="finish-part2">不继续</button><button class="primary" id="continue-part3">继续同一 Topic 的 Part 3 ↗</button></div></section>
+    <div class="practice-workspace"><section class="studio" id="studio" aria-label="练习工作台">
+      <div class="question-panel"><div class="question-toolbar"><div class="panel-caption"><span id="question-label">题目</span><span id="topic-badge" class="badge">准备开始</span></div><div class="question-tools"><button class="secondary replay-question" id="read-question" disabled>▶ 再听一遍</button><button class="secondary" id="next-question" disabled>下一题 →</button></div></div><div id="question-content" class="question-content empty"><h2>准备开始</h2></div><span id="question-source" hidden></span><div class="question-footer question-speed-footer"><div class="question-speed-control"><label for="question-rate">题目播放速度</label><select id="question-rate" aria-label="题目播放速度"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></div></div></div>
+      <div class="record-panel"><div class="panel-caption"><span>录音</span><span id="record-indicator">待开始</span></div><div class="record-visual"><div class="mic-orbit" id="mic-orbit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></svg></div><div class="timer" id="timer">00:00</div><p class="record-hint" id="record-hint"></p><div class="waveform" id="waveform" aria-hidden="true"></div></div><div class="record-actions"><button class="primary record-button" id="record-button" disabled>开始录音</button><button class="secondary" id="stop-recording" disabled>停止</button><button class="primary score-button" id="score-practice" disabled>评分 ✦</button></div><div class="recording-review"><audio id="playback" preload="metadata" hidden></audio><div id="playback-controls" class="audio-player" hidden><button class="audio-toggle" id="playback-toggle" aria-label="播放录音">▶</button><input id="playback-seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="录音播放进度"><span id="playback-time">00:00</span></div><div class="playback-speed"><a id="download-audio" class="text-button" hidden download="speaking-answer.wav">下载录音 ↓</a></div></div></div>
+    </section>
+    <section id="report-section" class="report-section" aria-label="评分反馈"><section id="part2-report-section" class="report-section" hidden></section></section></div>
+    </div>
+    <div id="mock-view" hidden>
+      <div class="mock-topbar"><ol class="exam-path" aria-label="实战流程"><li data-phase="name"><b>01</b><span>问候 & 姓名</span></li><li data-phase="part1"><b>02</b><span>Part 1<small>2–3 个话题 · 共 3 问</small></span></li><li data-phase="part2"><b>03</b><span>Part 2<small>准备 1 分钟 · 回答 2 分钟</small></span></li><li data-phase="part3"><b>04</b><span>Part 3<small>同一话题 · 3–4 问</small></span></li><li data-phase="closing"><b>05</b><span>反馈</span></li></ol><div class="mock-actions"><button class="secondary" id="mock-pause" hidden>暂停并评分</button><button class="secondary" id="mock-resume" hidden>继续实战</button><button class="secondary" id="mock-restart" hidden>重新开始</button><button class="primary" id="start-mock">开始实战 ↗</button></div></div>
+      <div class="status-message" id="mock-status" role="status" aria-live="polite"></div>
+      <div class="mock-workspace"><section class="studio mock-studio" id="mock-studio" aria-label="模拟实战工作台">
+        <div class="question-panel"><div class="panel-caption"><span id="mock-phase-label">考官</span><span class="badge" id="mock-stage-badge">准备开始</span></div><div id="mock-question" class="question-content empty"><h2>准备开始</h2></div><div class="question-footer"><span id="mock-source"></span><button class="text-button" id="mock-replay" hidden>▶ 重新听题</button><div class="question-speed-control"><label for="mock-question-rate">题目播放速度</label><select id="mock-question-rate" aria-label="题目播放速度" title="从下一次考官发言开始生效"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></div></div></div>
+        <div class="record-panel"><div class="panel-caption"><span>录音</span><span id="mock-indicator">待开始</span></div><div class="mock-capture-status"><span class="live-dot" id="mock-live-dot"></span><span id="mock-recording-status">待开始</span><small id="mock-total-time">00:00</small></div><div class="mic-orbit" id="mock-orbit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></svg></div><div class="timer" id="mock-timer">00:00</div><p class="record-hint" id="mock-hint"></p><div class="waveform" id="mock-waveform" aria-hidden="true"></div><button class="primary record-button" id="mock-answer-done" hidden>回答完成，下一题</button><label class="mock-auto"><input type="checkbox" id="mock-auto-stop" checked>停顿 5 秒后进入下一题</label><audio id="mock-playback" preload="metadata" hidden></audio><div id="mock-playback-controls" class="recording-replay" hidden><button class="text-button" id="mock-playback-toggle" data-playback-label="true" aria-label="播放实战录音">▶ 播放录音</button></div><div class="playback-speed"><a class="text-button" id="mock-download" hidden download="speaking-mock.wav">下载录音 ↓</a></div></div>
+      </section>
+      <section class="report-section" id="mock-report-section" aria-label="模拟实战反馈"></section></div>
+    </div>
+    <section id="history-section" class="history-section" hidden aria-label="练习记录页面">
+      <section class="history-overview" aria-labelledby="history-list-title">
+        <div class="section-head"><div><h2 id="history-list-title">最近的练习 <span id="history-count" class="badge">0 条</span></h2></div><button class="text-button" id="clear-history">清空记录</button></div>
+        <div id="history-list" class="history-list" role="listbox" aria-label="选择练习记录"></div>
+        <div id="history-empty" class="history-empty" hidden><h2>还没有练习记录</h2><button class="primary" id="history-start-practice">去练习 ↗</button></div>
+      </section>
+      <div id="history-detail" class="history-detail" hidden aria-live="polite">
+        <section id="history-recordings" class="history-recordings" aria-label="练习录音" hidden></section>
+        <section id="history-answers" class="history-answers" aria-label="本次练习的题目和回答"></section>
+        <section id="history-report-section" class="report-section" aria-label="所选记录的评分与建议" hidden></section>
+        <section id="history-part2-report-section" class="report-section" aria-label="关联 Part 2 反馈" hidden></section>
+      </div>
+    </section>
+    <section id="bank-heading" class="page-heading" hidden aria-hidden="true"></section>
+  <section id="bank-view" class="bank-page" aria-labelledby="bank-title" hidden>
+    <div class="bank-sticky"><div class="bank-page-heading"><h1 id="bank-title">本季题库</h1><span>2026 年 9–12 月</span></div>
+      <div class="bank-selection"><div><small id="bank-selection-label">选择一个话题</small><strong id="bank-selected-topic">未选择话题</strong><p id="bank-practice-note"></p></div><button class="primary" id="start-bank-practice" disabled>开始练习 ↗</button></div>
+      <input id="bank-search" type="search" placeholder="搜索中文或英文话题…" aria-label="搜索题库"><div class="bank-switch" aria-label="选择题库部分"><button class="secondary selected" id="bank-p1" aria-pressed="true">Part 1</button><button class="secondary" id="bank-p2" aria-pressed="false">Part 2</button><button class="secondary" id="bank-p3" aria-pressed="false">Part 3</button><span id="bank-topic-count"></span></div><div id="bank-status" role="status" aria-live="polite"></div>
+    </div><div id="bank-list"></div>
+  </section>
+  </main>
+  <dialog id="settings-dialog"><form id="settings-form">
+    <div class="dialog-top"><h2>模型设置</h2><button type="button" class="icon-button" id="close-settings" aria-label="关闭设置">×</button></div>
+    <div class="model-source-switch" role="group" aria-label="评分模型来源"><button type="button" class="secondary selected" id="model-default" aria-pressed="true">网站默认模型</button><button type="button" class="secondary" id="model-custom" aria-pressed="false">使用自己的 API</button></div>
+    <div id="model-default-summary" class="preview-feedback"></div>
+    <fieldset id="model-custom-fields" hidden disabled><label>接口地址（Base URL）<input type="url" id="api-base-url" autocomplete="off" spellcheck="false" required placeholder="输入自己的 Base URL"></label><label>API Key<input type="password" id="api-key" autocomplete="off" placeholder="输入自己的 API Key"></label><label>音频模型<input id="audio-model" autocomplete="off" required placeholder="输入要使用的模型名称"></label></fieldset>
+    <div id="settings-status" role="status" aria-live="polite"></div><div class="dialog-actions"><button class="text-button" type="button" id="disconnect-model" hidden>清除自定义配置</button><button class="secondary" type="button" id="test-model">测试连接</button><button type="submit" class="primary">保存设置</button></div>
+  </form></dialog>
+  </div>
+</body>
+</html>

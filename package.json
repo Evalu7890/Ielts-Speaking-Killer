@@ -1,0 +1,10 @@
+{
+  "name": "ielts-speaking-agent-tests",
+  "private": true,
+  "scripts": {
+    "test": "node tests/boot.test.mjs && node tests/audio.test.mjs && node tests/voices.test.mjs && node tests/recordings.test.mjs && node tests/mock-audio.test.mjs && node tests/mock-controller.test.mjs && node tests/app-navigation.test.mjs"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "6.2.8"
+  }
+}
